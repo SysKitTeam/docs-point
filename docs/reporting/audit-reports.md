@@ -308,7 +308,7 @@ There are no additional actions available for this report.
 
 View the history of main sharing link changes on your selected site(s), including who changed them and whether access was broadened.
 
-The main link is the default sharing link for a file or folder. Use this report to spot items where the audience was widened, for example from Specific people to Anyone in your organization.
+The main link is the default sharing link for a file or folder. Use this report to spot items where the audience was widened, for example, from `Specific People` to `People in your org`.
 
 ### Generate Report
 
@@ -342,6 +342,11 @@ Here, you can:
 
 ### Report Data
 
+The report opens on the **File / Folder** view by default. Use the **Show by** toggle at the top of the report to switch between:
+
+* **File / Folder** - changes are grouped under the URL of each file or folder. Use **Collapse All** / **Expand All** to collapse or expand all groups.
+* **Event** - each main link setting change is shown in a separate row.
+
 The default columns displayed in the report are:
     
 * **Date**
@@ -353,7 +358,7 @@ The default columns displayed in the report are:
 * **Changed To** - the audience after the change
 * **Permission After**
 * **Changed By**
-* **Changed In** - where the change was made
+* **Changed in** - where the change was made
 
 The additional columns available in the column chooser are:
 * **Application**
@@ -361,6 +366,6 @@ The additional columns available in the column chooser are:
 
 The report can be grouped by any column. To see more details, **expand each row** by clicking the arrow in the date column. Here, you will find **all properties for the selected event**.
 
-The Main Link Settings Changes report can be **exported as XLSX and CSV files**. There is also the **option to schedule** the report. 
+The Main Link Setting Changes report can be **exported as XLSX and CSV files**. There is also the **option to schedule** the report. 
  
 There are no additional actions available for this report.
