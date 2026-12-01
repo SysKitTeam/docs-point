@@ -188,6 +188,7 @@ const sidebars: SidebarsConfig = {
                 id: 'releases/enterprise/syskit-point-2026-4/README',
               },
               items: [
+                'releases/enterprise/syskit-point-2026-4/point-2026-4-169-release-note',
                 'releases/enterprise/syskit-point-2026-4/point-2026-4-167-release-note',
               ],
             },
