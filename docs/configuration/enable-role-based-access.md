@@ -92,7 +92,7 @@ However, **Global Viewers will not be able to**:
 * **Manage Syskit Point settings**
 
 :::info
-**Global Viewers who are also Syskit Point Collaborators** can run actions in **Workspace Review** tasks and policy vulnerability tasks assigned to them. In these tasks, they can run the actions available to collaborators on the workspaces they own, and complete the review. Access Review tasks are not included.
+**Global Viewers who are also Syskit Point Collaborators** can run actions in **Workspace Review** tasks and policy vulnerability tasks assigned to them. In these tasks, they can run the actions available to collaborators on the workspaces they own and complete the review. Access Review tasks are not included.
 
 Outside of these tasks, they keep read-only access in Syskit Point.
 :::

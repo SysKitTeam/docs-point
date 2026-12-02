@@ -9,7 +9,7 @@ description: This article provides an overview of the workspace review process f
 To monitor workspace reviews, please make sure you have [enabled and configured at least one Workspace Review policy](../setup-workspace-review.md).
 :::
 
-The **Workspace Review policy** helps organizations **maintain and secure their Microsoft 365 environment by enabling regular, structured, and recommendation-driven review of the most essential workspace settings**. It provides automated tasks for workspace owners to review and resolve policy vulnerabilitys related to **access, privacy, and sensitivity**. 
+The **Workspace Review policy** helps organizations **maintain and secure their Microsoft 365 environment by enabling regular, structured, and recommendation-driven review of the most essential workspace settings**. It provides automated tasks for workspace owners to review and resolve policy vulnerabilities related to **access, privacy, and sensitivity**. 
 
 Unlike Access Review, which focuses on reviewing users' access, the Workspace Review includes additional governance checks, such as: 
 

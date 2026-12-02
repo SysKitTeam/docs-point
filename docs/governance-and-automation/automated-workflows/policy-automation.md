@@ -137,7 +137,7 @@ In the following table, you can find all predefined properties and operators cur
   | Number of Items shared with Everyone | Equal, Not Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
   | Number of Owners | Equal, Not Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
   | Number of Sensitive Anonymous Links | Equal, Not Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
-  | Number of Sensititve Company-Wide Links | Equal, Not Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
+  | Number of Sensitive Company-Wide Links | Equal, Not Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
   | Number of Sensitive Files | Equal, Not Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
   | Number of Shadow Users | Equal, Not Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
   | Owner Company Name | Includes Any Of, Are All Within, Includes None Of | Select one or multiple values from available values |
