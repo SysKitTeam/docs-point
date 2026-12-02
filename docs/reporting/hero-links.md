@@ -113,6 +113,8 @@ Syskit Point collects audit events for main links, such as when a main link is u
 
 You can see these events on the [Audit Logs Overview report](audit-reports.md#audit-logs-overview-report). For **Updated main link** events, the **Additional Info** column shows what changed on the main link.
 
+To see the history of main link setting changes on files and folders, including who made each change, the previous and new setting, and whether the change gave a wider audience access, use the [Main Link Setting Changes report](audit-reports.md#main-link-setting-changes-report).
+
 To check or change which activities are collected, take a look at the [Customize Audit Logs Collection article](../configuration/customize-audit-logs-collection.md).
 
 ## Related Articles

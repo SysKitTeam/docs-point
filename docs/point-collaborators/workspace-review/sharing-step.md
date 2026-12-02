@@ -48,12 +48,13 @@ The columns available are:
 
 * **Name (2)** of the content shared 
 * **Accessible to (3)** - shows who can use the link
-* **Access (4)** - the level of sharing given through the link, for example, view-only, password-protected (edit), etc.
+* **Access (4)** - the level of access given through the link, for example, `can view`, `can view, but not download`, `can edit`, or `can upload files to the folder`; these are the same values as in the **Access level** column on the [Sharing Links report](../../reporting/external-sharing-reports.md#sharing-links)
+  * For password-protected Anyone links, `(password protected)` is added after the value, for example, `can view (password protected)`
 * **Expiration Date (5)** - shows when the link is set to expire
 * **Last Used (6)** - the date the content was last used
 * **Sensitivity label (7)** - shows if there is a sensitivity label assigned to the content
 * **Link Created On (8)** - shows when the link was created
-* **Recommendation (9)** - this section provides a recommendation from Syskit Point on what actions should be taken if there are any notable recommendations to be made. The following recommendation could be suggested:
+* **Recommendation** - provides a recommendation from Syskit Point on what actions should be taken. The column is shown next to the actions only when at least one item in the section has a recommendation, and items with a recommendation are listed first by default. The following recommendation could be suggested:
    * **Expired Links** - expired sharing links are no longer valid. You can safely remove them to reduce clutter and keep your workspace clean and secure 
 * The **Remove Sharing Link (10)** action
   * Clicking this action opens the Remove Sharing Link modal, where you need to confirm the removal of the sharing link
@@ -77,13 +78,14 @@ The columns available are:
 
 * **Name (3)** - the name of the content
 * **Accessible to (4)** - shows who can use the link
-* **Access (5)** - the level of sharing given through the link, for example, view-only, password-protected (edit), etc.
+* **Access (5)** - the level of access given through the link, for example, `can view`, `can view, but not download`, `can edit`, or `can upload files to the folder`; these are the same values as in the **Access level** column on the [Sharing Links report](../../reporting/external-sharing-reports.md#sharing-links)
+  * For password-protected Anyone links, `(password protected)` is added after the value, for example, `can view (password protected)`
 * **Expiration Date (6)** - shows when the link is set to expire
 * **Last Used (7)** - the date the content was last used
   * If a link has no usage date, a tooltip in this column explains why the date is missing
 * **Sensitivity Label (8)** - shows if there is a sensitivity label assigned to the content
 * **Link Created On (9)** - shows when the link was created
-* **Recommendation (10)** - this section provides a recommendation from Syskit Point on what actions should be taken if there are any notable recommendations to be made. The following recommendation could be suggested:
+* **Recommendation** - provides a recommendation from Syskit Point on what actions should be taken. The column is shown next to the actions only when at least one item in the section has a recommendation, and items with a recommendation are listed first by default. The following recommendation could be suggested:
    * **Unused Link** - unused links are links that haven't been used in the last 30 days
 * The **Remove Sharing Link (11)** action
   * Clicking this action opens the Remove Sharing Link modal, where you need to confirm the removal of the sharing link
@@ -111,12 +113,13 @@ On this screen, you can find the following:
 
 The columns available are: 
 * **Name (3)** - the name of the content
-* **Link Type (4)** - the level of sharing given through the link, for example, view-only, password-protected (edit), etc.
+* **Access (4)** - the level of access given through the link, for example, `can view`, `can view, but not download`, `can edit`, or `can upload files to the folder`; these are the same values as in the **Access level** column on the [Sharing Links report](../../reporting/external-sharing-reports.md#sharing-links)
+  * For password-protected Anyone links, `(password protected)` is added after the value, for example, `can view (password protected)`
 * **Expiration Date (5)** - shows when the link is set to expire
 * **Last Used (6)** - the date the content was last used
 * **Sensitivity Label (7)** - shows if there is a sensitivity label assigned to the content
 * **Link Created On (8)** - shows when the link was created
-* **Recommendation (9)** - this section provides a recommendation from Syskit Point on what actions should be taken if there are any notable recommendations to be made. The following recommendations could be suggested:
+* **Recommendation** - provides a recommendation from Syskit Point on what actions should be taken. The column is shown next to the actions only when at least one item in the section has a recommendation, and items with a recommendation are listed first by default. The following recommendations could be suggested:
    * **Expired Link** - expired sharing links are no longer valid, so you can remove them to reduce clutter and keep your workspace clean and secure
    * **Unused Link** - unused links are links that haven't been used in the last 30 days
 * The **Remove Sharing Link (10)** action
@@ -146,12 +149,12 @@ On this screen, you can find the following:
 The columns available are: 
 
 * **Name (3)** - the name of the content
-* **Company-Wide Link Type (4)** - the level of sharing given through the link, for example, can edit, view-only, etc.
+* **Access (4)** - the level of access given through the link, for example, `can view`, `can view, but not download`, `can edit`, or `can upload files to the folder`; these are the same values as in the **Access level** column on the [Sharing Links report](../../reporting/external-sharing-reports.md#sharing-links)
 * **Expiration Date (5)** - shows when the link is set to expire
 * **Last Used (6)** - shows when the link was last used
 * **Sensitivity Label (7)** - shows if there is a sensitivity label assigned to the content
 * **Link Created On (8)** - shows when the link was created
-* **Recommendation (9)** - this section provides a recommendation from Syskit Point on what actions should be taken if there are any notable recommendations to be made. The following recommendations could be suggested:
+* **Recommendation** - provides a recommendation from Syskit Point on what actions should be taken. The column is shown next to the actions only when at least one item in the section has a recommendation, and items with a recommendation are listed first by default. The following recommendations could be suggested:
    * **Expired Link** - expired sharing links are no longer valid, so you can remove them to reduce clutter and keep your workspace clean and secure
    * **Unused Link** - unused links are links that haven't been used in the last 30 days
 * The **Remove Sharing Link (10)** action

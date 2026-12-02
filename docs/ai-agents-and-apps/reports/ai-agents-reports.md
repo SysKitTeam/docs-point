@@ -46,7 +46,7 @@ Once the report is generated successfully, two tiles at the top summarize the st
     * If the automation is already turned on, the button is called **Manage automation**
   * **Shared** - agents shared with at least one other person
   * **Shared with everyone** - agents shared with everyone in the organization
-  * **Inactive agents** - agents that are no longer being used
+  * **Inactive agents** - agents with no activity in the last 90 days
 
 The report grid shows the following columns:
 
@@ -57,7 +57,7 @@ The report grid shows the following columns:
 * **Access** - whether the agent is Private, Shared, or available to Everyone
 * **Insights** - highlights such as Ownerless, Blocked, Sensitive, or Inactive
 
-Use the **Inactive** view to find agents that are no longer being used and decide whether they are still needed.
+Use the **Inactive** view to find agents that are no longer being used and decide whether they are still needed. By default, an agent is considered inactive when it has had no activity in the last 90 days. The Inactive insight and view become available once Syskit Point has collected 90 days of agent activity.
 
 The additional columns available in the column chooser are:
 
@@ -118,6 +118,7 @@ The agent details screen contains the following tiles:
 * **The Insights tile** shows the same highlights as the **Insights** column on the Agents Inventory report, with slightly more detail, showcasing any potential issues
 * **The Active users** tile shows the number and list of active users that have utilized the agent in the last 30 days
 * **The Knowledge Sources tile** lists the knowledge sources the agent uses, with the **Name**, **Type**, **Location**, and **Sensitivity Label** of each source.
+  * File sensitivity labels are the same as on the [Sensitivity Labels report](../../reporting/sensitivity-labels.md). If no sensitivity label is stored for a file, the sensitivity label of the site where the file is located can be shown instead.
 * **The Tools tile** lists the tools the agent uses, with the **Tool**, **Type**, and whether the tool is **Enabled**
   * The tile header shows the number of tools and how many of them are enabled
   * Clicking **Explore** opens the full list of the agent's tools
@@ -167,6 +168,7 @@ The default columns displayed in the report are:
 * **Type** of the knowledge source
 * **Location** of the knowledge source
 * **Sensitivity Label** applied to the knowledge source
+  * File sensitivity labels are the same as on the [Sensitivity Labels report](../../reporting/sensitivity-labels.md). If no sensitivity label is stored for a file, the sensitivity label of the site where the file is located can be shown instead.
 
 ## Agent Tools Report
 
