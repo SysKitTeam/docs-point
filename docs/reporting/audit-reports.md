@@ -11,6 +11,7 @@ In this article, there is information on five audit logs reports available throu
 * [Site Permissions Changes Report](#site-permissions-changes-report)
 * [User Activity Report](#user-activity-report)
 * [File and Page Activities Report](#file-and-page-activities-report)
+* [Main Link Setting Changes Report](#main-link-setting-changes-report)
 
 
 These reports can be accessed in the Report section by selecting the **Audit Logs** category from the dropdown filter.
@@ -57,7 +58,7 @@ The default columns displayed in the report are:
 * **Performed By**
 * **IP Address**
 * **Item**
-* **Details**
+* **Additional Info**
     
 There are no additional columns available in the **column chooser**.
 
@@ -65,10 +66,14 @@ To see more details, **expand each row** by clicking the arrow next to the date 
 
 ### Report Actions
 
-The Audit Logs Overview report can be **exported as an XLSX file**. **Clicking the arrow symbol** next to Export provides two options: **Export all** and **Export without details**. Selecting Export without details means that the exported report **won't include the details section**.  
-
-There is also the **option to schedule the report**. **A scheduled report includes the details section**. The Export without details action cannot be scheduled. 
-
+The Audit Logs Overview report can be **exported as an XLSX file**. 
+* By **clicking Export** directly, **the default file exported won't include the details section**.
+* **Clicking the arrow symbol** next to Export provides two options:
+  * **Export with details** - selecting this means that the exported report **will include the details section**.
+  * **Export without details**- selecting this means that the exported report **won't include the details section**.
+ 
+There is also the **option to schedule** the report. **A scheduled report does not includes the details section**.
+ 
 There are no additional actions available for this report.
 
 ## Exchange Logs Report
@@ -110,7 +115,7 @@ The default columns displayed in the report are:
 * **Performed By**
 * **IP Address**
 * **Item**
-* **Details**
+* **Additional Info**
     
 There are no additional columns in the **column chooser**.
 
@@ -119,15 +124,19 @@ To see more details, **expand each row** by clicking the arrow next to the date 
 
 ### Report Actions
 
-The Exchange Logs report can be **exported as an XLSX file**. **Clicking the arrow symbol** next to Export provides two options: **Export all** and **Export without details**. Selecting Export without details means that the exported report **won't include the details section**.  
+The Exchange Logs report can be **exported as an XLSX file**. 
+* By **clicking Export** directly, **the default file exported won't include the details section**.
+* **Clicking the arrow symbol** next to Export provides two options:
+  * **Export with details** - selecting this means that the exported report **will include the details section**.
+  * **Export without details**- selecting this means that the exported report **won't include the details section**.
+ 
+There is also the **option to schedule** the report. **A scheduled report does not includes the details section**.
 
-There is also the **option to schedule the report**. 
-
-There are no additional actions available for this report. **A scheduled report includes the details section**. The Export without details action cannot be scheduled. 
+There are no additional actions available for this report. 
 
 ## Site Permissions Changes Report
 
-This report provides insight into details for any permissions changes on selected site(s). 
+This report provides details on any permission changes for selected site(s). 
 * For example, if somebody shares a file or creates a sharing link, you can see it here.
 
 
@@ -163,7 +172,7 @@ The default columns displayed in the report are:
 * **Performed By**
 * **IP Address**
 * **Item**
-* **Details**
+* **Additional Info**
 
 There are no additional columns available in the **column chooser**.
 
@@ -171,12 +180,15 @@ To see more details, **expand each row** by clicking the arrow next to the date 
 
 ### Report Actions
 
-The Site Permissions Changes report can be **exported as an XLSX file**. **Clicking the arrow symbol** next to Export provides two options: **Export all** and **Export without details**. Selecting Export without details means that the exported report **won't include the details section**.  
+The Site Permissions Changes report can be **exported as an XLSX file**.
+* By **clicking Export** directly, **the default file exported won't include the details section**.
+* **Clicking the arrow symbol** next to Export provides two options:
+  * **Export with details** - selecting this means that the exported report **will include the details section**.
+  * **Export without details**- selecting this means that the exported report **won't include the details section**.
+ 
+There is also the **option to schedule** the report. **A scheduled report does not includes the details section**. 
 
-There is also the **option to schedule the report**. 
-
-There are no additional actions available for this report. **A scheduled report includes the details section**. The Export without details action cannot be scheduled. 
-
+There are no additional actions available for this report.
 
 ## User Activity Report
 
@@ -217,7 +229,7 @@ The default columns displayed in the report are:
 * **Performed By**
 * **IP Address**
 * **Item**
-* **Details**
+* **Additional Info**
     
 There are no additional columns in the **column chooser**.
 
@@ -225,12 +237,15 @@ To see more details, **expand each row** by clicking the arrow next to the date 
 
 ### Report Actions
 
-The User Activity report can be **exported as an XLSX file**. **Clicking the arrown symbol** next to Export provides two options: **Export all** and **Export without details**. Selecting Export without details means that the exported report **won't include the details section**.  
+The User Activity report can be **exported as an XLSX file**. 
+* By **clicking Export** directly, **the default file exported won't include the details section**.
+* **Clicking the arrow symbol** next to Export provides two options:
+  * **Export with details** - selecting this means that the exported report **will include the details section**.
+  * **Export without details**- selecting this means that the exported report **won't include the details section**.
+ 
+There is also the **option to schedule** the report. **A scheduled report does not includes the details section**.
 
-There is also the **option to schedule the report**. 
-
-There are no additional actions available for this report. **A scheduled report includes the details section**. The Export without details action cannot be scheduled. 
-
+There are no additional actions available for this report.
 
 ## File and Page Activities Report
 
@@ -271,7 +286,7 @@ The default columns displayed in the report are:
 * **Performed By**
 * **IP Address**
 * **Item**
-* **Details**
+* **Additional Info**
     
 There are no additional columns in the **column chooser**.
 
@@ -279,8 +294,78 @@ To see more details, **expand each row** by clicking the arrow next to the date 
 
 ### Report Actions
 
-The File and Page Activities report can be **exported as an XLSX file**. **Clicking the arrow symbol** next to Export provides two options: **Export all** and **Export without details**. Selecting Export without details means that the exported report **won't include the details section**.  
+The File and Page Activities report can be **exported as an XLSX file**. 
+* By **clicking Export** directly, **the default file exported won't include the details section**.
+* **Clicking the arrow symbol** next to Export provides two options:
+  * **Export with details** - selecting this means that the exported report **will include the details section**.
+  * **Export without details**- selecting this means that the exported report **won't include the details section**.
+ 
+There is also the **option to schedule** the report. **A scheduled report does not includes the details section**.
+ 
+There are no additional actions available for this report.
 
-There is also the **option to schedule the report**. 
+## Main Link Setting Changes Report
 
-There are no additional actions available for this report. **A scheduled report includes the details section**. The Export without details action cannot be scheduled. 
+View the history of main sharing link changes on your selected site(s), including who changed them and whether access was broadened.
+
+The main link is the default sharing link for a file or folder. Use this report to spot items where the audience was widened, for example, from `Specific People` to `People in your org`.
+
+### Generate Report
+
+* **Click the Reports button**; it is located on the left side of your Syskit Point.
+* **Select Audit Logs in the filter**; it can be found in the upper left corner.
+* **Click the Main Link Setting Changes report** to generate the report.
+
+### Selection & Filters
+
+After clicking the report tile, a selection step opens with the following columns shown:
+
+* Name
+* URL
+* Primary Admin
+* Last Modified
+* Storage Used
+* Sharing Settings
+
+Here, you can:
+
+* **Select one or multiple workspaces** (sites, Microsoft Teams, Microsoft 365 Groups, OneDrive) for which the report should be generated.
+ 
+* **Show events from**:
+  * Today - selected by default
+  * Yesterday
+  * Last 7 Days  
+  * Last 30 Days
+  * Custom - which enables you to select specific start and end dates for events to be shown
+
+* **Click Run Report** to generate the Main Link Setting Changes report.
+
+### Report Data
+
+The report opens on the **File / Folder** view by default. Use the **Show by** toggle at the top of the report to switch between:
+
+* **File / Folder** - changes are grouped under the URL of each file or folder. Use **Collapse All** / **Expand All** to collapse or expand all groups.
+* **Event** - each main link setting change is shown in a separate row.
+
+The default columns displayed in the report are:
+    
+* **Date**
+* **Item**
+* **URL**
+* **Broadened** - marked when the change gave a wider audience access
+* **Changed From** - the audience before the change
+* **Permission Before**
+* **Changed To** - the audience after the change
+* **Permission After**
+* **Changed By**
+* **Changed in** - where the change was made
+
+The additional columns available in the column chooser are:
+* **Application**
+* **IP Address** 
+
+The report can be grouped by any column. To see more details, **expand each row** by clicking the arrow in the date column. Here, you will find **all properties for the selected event**.
+
+The Main Link Setting Changes report can be **exported as XLSX and CSV files**. There is also the **option to schedule** the report. 
+ 
+There are no additional actions available for this report.

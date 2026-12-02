@@ -1,6 +1,7 @@
 import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
+import {getLlmIncludeOrder} from './src/config/llmIncludeOrder';
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
@@ -63,6 +64,9 @@ const config: Config = {
           sidebarPath: './sidebars.ts',
           showLastUpdateTime: true,
           showLastUpdateAuthor: false,
+          admonitions: {
+            keywords: ['note', 'tip', 'info', 'warning', 'danger', 'video'],
+          },
           // Remove this to remove the "edit this page" links.
           //editUrl:
             //'https://github.com/SysKitTeam/docs-point',
@@ -76,20 +80,54 @@ const config: Config = {
     ],
   ],
 
+  themes: [
+    [
+      require.resolve('@easyops-cn/docusaurus-search-local'),
+      {
+        indexDocs: true,
+        indexBlog: false,
+        indexPages: false,
+        docsRouteBasePath: '/',
+        hashed: true,
+        highlightSearchTermsOnTargetPage: true,
+      },
+    ],
+  ],
+
   plugins: [
     'docusaurus-plugin-hubspot',
     'plugin-image-zoom',
     [
-      'docusaurus-lunr-search',
-      {
-        highlightResult: true,
-        disableVersioning: true,
-      },
-    ],
-    [
       '@docusaurus/plugin-google-tag-manager',
       {
         containerId: 'GTM-NFPDG3D', // Replace with your GTM container ID
+      },
+    ],
+    [
+      'docusaurus-plugin-llms',
+      {
+        title: 'Syskit Point Documentation',
+        description: 'Technical documentation for Syskit Point — Microsoft 365 management and governance.',
+        docsDir: 'docs',
+        generateLLMsTxt: true,
+        generateLLMsFullTxt: true,
+        excludeImports: true,
+        removeDuplicateHeadings: true,
+        includeUnmatchedLast: false,
+        pathTransformation: {
+          ignorePaths: ['docs'],
+          addPaths: ['point'],
+        },
+        includeOrder: getLlmIncludeOrder(),
+        customLLMFiles: [
+          {
+            filename: 'llms-releases.txt',
+            includePatterns: ['releases/**/*.md'],
+            fullContent: true,
+            title: 'Syskit Point Release Notes',
+            description: 'Release notes for Syskit Point Cloud and Enterprise editions.',
+          },
+        ],
       },
     ],
   ],

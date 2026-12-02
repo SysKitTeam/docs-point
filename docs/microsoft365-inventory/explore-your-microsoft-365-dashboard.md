@@ -1,4 +1,4 @@
-﻿---
+---
 description: This article describes all the information presented in the Syskit Point Dashboard.
 ---
 
@@ -12,7 +12,7 @@ You can use Dashboard to:
 * **Find summary data** on your workspaces, internal and external users, sharing links, and used storage - all numbers are drillable, taking you to the related reports, which will show more details.
 * **Detect potential issues**, for example, if your environment has inactive or orphaned workspaces.
 
-The Dashboard is the home page of Syskit Point and shows as soon as you log in. 
+The Dashboard is the home page of Syskit Point and is shown as soon as you log in. 
 
 The **Syskit Point** Dashboard shows Syskit Point administrators the following information in the tiles:
 
@@ -27,7 +27,9 @@ The **Syskit Point** Dashboard shows Syskit Point administrators the following i
 * [License Optimization](#license-optimization)
 * [Power Platform](#power-platform)
 * [Workspace Sensitivity](#workspace-sensitivity)
-* [SharePoint Agents](#sharepoint-agents)
+* [AI & app governance](#ai--app-governance)
+* [Workspace Review](#workspace-review)
+* [Cleanup Opportunities](#cleanup-opportunities)
 
 
 The **Syskit Point** Dashboard shows Syskit Point collaborators the following information in the tiles:
@@ -96,10 +98,11 @@ This tile provides the following storage metrics:
 The **View All** link opens the **Storage Metrics report** showing tenant-wide storage usage, usage trend through time, and the largest sites in your tenant.
 
 You can also find information on:
-* How much storage you saved
-* How much storage you could save
+* Storage Saved - how much **storage you saved**
+* Cleanup Opportunities - how much **storage you could save** 
+* Archive Opportunities - how much **storage you could reclaim by archiving stale files** across your tenant, based on your [Stale Files policies](../governance-and-automation/stale-files/stale-files-admin.md)
 
-The **Clean Up** link opens the **Storage Metrics report**, where you can select the workspaces on which you want to perform a storage clean-up.
+The **Optimize Storage** link opens the [**Storage Metrics report**](../storage-management/storage-reports.md#storage-metrics), where you can select the workspaces on which you want to perform a storage clean-up or archive stale files.
 
 ![Storage tile ](../../static/img/dashboard-storage-tile.png)
 
@@ -117,7 +120,7 @@ Storage data displayed on the Dashboard can differ from the data provided by the
 
 ## Security & Compliance
 
-The Security and Compliance Checks tile shows the most important vulnerabilities and misalignments in your environment. These checks keep you up-to-date so you can react quickly and efficiently to keep your environment secure and under control.
+The Security and Compliance Checks tile shows the most important vulnerabilities and misalignments in your environment. These checks keep you up to date so you can react quickly and efficiently to keep your environment secure and under control.
 
 The tile on the Dashboard shows:
 * The number of high-risk vulnerabilities
@@ -177,9 +180,9 @@ Here you can find the total number of:
 
 Clicking the External users opens the **Users Overview** screen with filtered external/ad-hoc users.
 
-Drill on the **Sites With External Sharing** number opens the **External Sharing** view on the **Sites Overview** screen. Here, you can find Microsoft Teams, Microsoft 365 Groups, sites, and OneDrive with **external sharing setting set to any other value than 'Only people in your organization'**.
+Clicking the **Sites With External Sharing** number opens the **External Sharing** view on the **Sites Overview** screen. Here, you can find Microsoft Teams, Microsoft 365 Groups, sites, and OneDrive with the **external sharing setting set to any value other than 'Only people in your organization'**.
 
-Clicking the **Anonymous Links** number opens the **Sharing Links** report in the Report Center. Here, only links shared with anyone are displayed. You can remove specific links with the help of actions available in the side panel.
+Clicking the **Anonymous Links** number opens the **Sharing Links** report in the Report Center. Here, only links shared with anyone are displayed. You can remove specific links with the help of the actions available in the side panel.
 
 The last information on this tile is the number of **Sites With Anonymous Sharing**. The drill opens the **Anonymous Sharing view** on the Sites Overview screen. Here, only workspaces with the external sharing settings set to **'Anyone'** are displayed.
 
@@ -239,7 +242,7 @@ The tile on the Dashboard shows:
 
 * License Overview section, which shows the **number of purchased licenses** and the **total annual cost** for your licenses
 
-* A chart thatr shows the number of:
+* A chart that shows the number of:
   * Active licenses
   * Active licenses assigned to an Inactive User
   * Unassigned licenses
@@ -303,26 +306,60 @@ The tile on the Dashboard shows:
 * **The number of Unlabeled Workspaces** - clicking on this or the **Ask Owners** button next to it opens the Workspaces Without a Sensitivity Label screen in the Security and Compliance checks section, where you can perform the **Apply Label** or **Ask Owners** actions.
   * [For details on how to resolve the Workspaces without a Sensitivity Label vulnerability, take a look at this article.](../governance-and-automation/security-compliance-checks/workspaces-without-sensitivity.md)
 
-* **Infomation box** - this provides some additional information on sensitivity labels in general as well as a link to an article that explains it in more detail
+* **Information box** - this provides some additional information on sensitivity labels in general as well as a link to an article that explains it in more detail
 
-* [For details on how to enable Sensitivity Labels in Point, take a look at this article.](../governance-and-automation/provisioning/enable-sensitivity-labels.md)
+* [For details on how to enable Sensitivity Labels in Point, take a look at this article.](../configuration/enable-sensitivity-labels.md)
 
 * [If you want to learn how to manage your Sensitivity Labels in Point, take a look at this article.](../governance-and-automation/manage-sensitivity-labels.md)
 
 ![Workspace Sensitivity Tile](../../static/img/dashboard-workspace-sensitivity-tile.png)
 
 
-## SharePoint Agents 
+## AI & app governance
 
-The SharePoint Agents tile provides an **overview of all custom-built SharePoint Agents in your organization**. 
+The **AI & app governance** tile gives you an overview of the Microsoft agents and connected apps that are active in your tenant, and highlights how many of them need your attention.
 
-The tile on the Dashboard shows:
+The tile on the Dashboard shows the following:
 
-* **The total number of custom SharePoint Agents** in your environment
-* **The number of newly added custom SharePoint Agents** in the past 30 days
-* **The Explore** button
+* Under **Agents**, the number of agents by type - **Copilot Studio**, **SharePoint Agents**, and **Agent Builder** - together with the number of **Shared**, **Ownerless**, **Inactive**, and **Sensitive** agents
+  * Clicking **View all agents** opens the [**Agents Inventory**](../ai-agents-and-apps/reports/ai-agents-reports.md#agents-inventory-report) report, or click any of the counts to open the report filtered to that view
+* Under **Apps**, the number of **AI Assistants**, **Agent Identity**, **High Privileged**, **Unverified**, **Inactive**, and **Sensitive** apps
+  * Clicking **View all apps** opens the [**Apps Inventory**](../ai-agents-and-apps/reports/entra-apps-reports.md#apps-inventory-report) report, or click any of the counts to open the report filtered to that view
 
-Clicking the Explore button opens the Custom SharePoint Agents Inventory report. [For more details on the report, take a look at this article.](../reporting/ai-agents-reports.md) 
+[For more details on the AI & app governance Dashboard tile, take a look at this article.](../ai-agents-and-apps/ai-agents-and-apps-dashboard-tile.md)
 
-![SharePoint Agents Tile](../../static/img/dashboard-sharepoint-agents-tile.png)
+![AI & app governance Dashboard tile](../../static/img/dashboard-ai-agents-tile.png)
 
+## Workspace Review
+
+The **Workspace Review** tile shows the progress of current automated tasks.
+
+If the Workspace Review automation is not configured, the tile will help you navigate to the settings screen.
+
+* For more details, see the [Configure Workspace Review article](../governance-and-automation/workspace-review/setup-workspace-review.md)!
+
+When the Workspace Review is configured, the tile shows the following information:
+
+* The **number of workspaces reviewed**
+* The **number of actions performed** as part of a Workspace Review
+* The **top 3 used actions** with graphs showing the number estimate
+
+Clicking the **View All** button takes you to the [Workspace Review Insights screen](../governance-and-automation/workspace-review/monitor-workspace-review/workspace-review-insights.md)
+
+![Workspace Review Tile with Active Workspace Review Information](../../static/img/dashboard-workspace-review-tile.png)
+
+
+## Cleanup Opportunities
+
+The **Cleanup Opportunities** tile helps you identify and act on permission issues that build up over time, such as redundant unique permissions, inactive access, and sharing that no longer aligns with your current policies.
+
+The tile on the Dashboard shows the following:
+
+* The number of **Redundant Unique Permissions** and the **Set Up Automation** button, which opens the information dialog where you can turn on the **Automated cleanup** toggle or choose to Resolve Manually which open the **Unique Permissions** report
+* The number of **Inactive Unique Permissions** and the Resolve Manually button that opens the **Permissions Matrix** report
+* The number of **Leftover Anyone Links** and the **Set Up Automation** button, which opens the information dialog where you can turn on the **Automated cleanup** toggle or choose to Resolve Manually which opens the **Sharing Links** report
+* The number of **Leftover External Users** and the **Set Up Automation** button, which opens the information dialog where you can turn on the **Automated cleanup** toggle or choose to Resolve Manually which opens the **Externally Shared Content** report
+
+[For more details on the Cleanup Opportunities tile, take a look at this article.](../governance-and-automation/cleanup-opportunities.md)
+
+![Cleanup Opportunities tile](../../static/img/dashboard-cleanup-opportunities-tile.png)

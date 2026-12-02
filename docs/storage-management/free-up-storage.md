@@ -4,8 +4,6 @@ description: This article explains how to free up your storage on SharePoint sit
 
 # Free Up Storage
 
-
-
 The more your content grows over time, the harder it becomes to manage large amounts of data in your environment. 
 Over time, SharePoint sites might contain duplicate, outdated, or otherwise unnecessary files. Removing these files helps you:
 
@@ -24,9 +22,11 @@ In Syskit Point, there are several ways to free up space and complete the cleanu
 
 * [Delete Files Action](#delete-files)
 * [Archive Files Action](#archive-files)
+* [Archive Stale Files Action](#archive-stale-files)
 * [Clean Up Action on Storage Metrics report](#clean-up-action-on-site-storage-metrics-report)
 * [Clean Up Action on Site Storage Metrics report](#clean-up-action-on-site-storage-metrics-report)
 * [Clean Up Action on File Storage Details report](#clean-up-action-on-file-storage-details-report)
+* [How Deleting and Archiving Affect Storage](#how-deleting-and-archiving-affect-storage)
 
 
 :::info
@@ -70,12 +70,6 @@ You can access it by following these steps:
 
 ## Archive Files
 
-:::info
-
-**Please note** that the use of this feature depends on a Microsoft 365 functionality that is currently available in Public Preview and needs to be manually enabled on your tenant. General availability is expected in July 2026. [For more details, take a look at this Microsoft article.](https://learn.microsoft.com/en-us/microsoft-365/archive/archive-manage?view=o365-worldwide#manage-file-level-archive-preview)
-
-:::
-
 The Archive Files action lets you move inactive or unused SharePoint files to cold storage by using [Microsoft 365 Archive](https://learn.microsoft.com/en-us/microsoft-365/archive/archive-setup?view=o365-worldwide). This helps you reduce active SharePoint storage usage while keeping files available for search, compliance, and future access. 
 
 Archived files are not removed from SharePoint; they remain visible in the document library, marked with an archive icon, and are searchable through Microsoft 365. However, the files must be **reactivated** before they can be opened and **read**. 
@@ -83,6 +77,7 @@ Archived files are not removed from SharePoint; they remain visible in the docum
 When a file is archived, it:
 * Is moved to a cold storage tier within SharePoint
 * No longer consumes active SharePoint storage quota
+* Still counts towards the site's Size and storage limit, even though it no longer counts towards your tenant's active storage quota
 * Retains metadata, permissions, and compliance policies
 
 You can archive a file by following these steps:
@@ -151,9 +146,56 @@ You can access your archived files by following these steps:
 **Please note**: 
 * After reactivating the file, it can take up to 24 hours for the file to become active, with the state of the file marked as Reactivating until then. 
 * There is no reactivation fee when reactivating archived files.
-* Files that are reactivated cannot be archived again for 30 days.
+* Files that are reactivated cannot be archived again for 120 days.
 
 :::
+
+
+## Archive Stale Files
+
+The **Archive Stale Files** action lets you archive every file currently classified as stale on the selected site(s) in one bulk operation. It uses the same underlying [Archive Files](#archive-files) mechanism (Microsoft 365 Archive) but targets everything that matches your configured [Stale Files policies](../governance-and-automation/stale-files/stale-files-admin.md) instead of individually selected files.
+
+:::tip
+**Archiving is reversible.** Archived files stay in the same location in SharePoint and keep their permissions and metadata. Anyone with access can reactivate a file without admin approval or a reactivation fee. Files archived in the last 7 days reactivate instantly; older files can take up to 24 hours. See [Reactivate Archived Files](#reactivate-archived-files).
+:::
+
+:::info
+* At least one [Stale Files policy](../governance-and-automation/stale-files/stale-files-admin.md) must be configured and applied to be able to Archive Stale Files.
+* To archive stale files with the **Archive Stale Files** action, **Microsoft 365 Archive** must be enabled in your tenant. See [Set up Microsoft 365 Archive](https://learn.microsoft.com/en-us/microsoft-365/archive/archive-setup?view=o365-worldwide).
+:::
+
+You can archive stale files from three places:
+
+* On the **Storage Metrics report (1)**: 
+  * Open the **Stale Files - Potential Savings (2)** view by manually selecting it or **clicking Stale Files on the Potential Savings tile** 
+  * **Select one or more workspaces (3)** with stale files, based on your policies 
+  * Click **Archive Stale Files (4)** in the Manage section
+
+![Storage Metrics Report- Archive Stale Files](../../static/img/optimize-storage-storage-metrics-stale-files.png)
+
+* On the **Site Storage Metrics report (1)**: 
+  * In the Storage Optimization Opportunities tile, you can find the Stale Files section that states that you can **Archive up to X GB (2)** by archiving stale files 
+  * Click the **Archive (3)** button to archive all files that were determined stale by your policies
+    * The Archive Stale Files confirmation module opens, where you can confirm the archival and find **information on what conditions the files met (4)** to be determined stale.
+
+![Site Storage Metrics Report- Archive Stale Files](../../static/img/optimize-storage-site-storage-metrics-stale-files.png)
+
+![Site Storage Metrics Report- Archive Stale Files](../../static/img/optimize-storage-site-storage-metrics-stale-files-confirmation.png)
+
+* On the **Site Storage Metrics report (1)**: 
+  * **Select the Stale Files view (2)** for the report
+  * **Select one or more files (3)** that were classified as stale based on your policies 
+  * Click **Archive Files (4)** in the Manage section 
+
+![Storage Metrics Report- Archive Stale Files](../../static/img/optimize-storage-site-storage-metrics-stale-files-bulk.png)
+
+The same behaviors and limitations as the regular [Archive Files](#archive-files) action apply:
+
+* Files with retention labels can be archived; retention policies continue to apply.
+* Archived files remain visible in the document library, marked with an archive icon.
+* The action is only supported for SharePoint sites; OneDrive is not supported.
+
+Once a file is archived, it is excluded from the Stale Files view and from the potential-savings calculation.
 
 
 ## Clean Up Action on Storage Metrics Report
@@ -177,7 +219,7 @@ Once the Storage Metrics Report is generated, complete the next steps:
     * **Old File Versions (3)** - lets you clean up old file versions based on the value you set up in Settings.
     * **Number of File Versions (4)** - lets you clean up several old file versions based on the value you set up in Settings.
       * For more details on setting up these values, look at the [Configure Storage Management article](../configuration/configure-storage-management.md).
-    * **All but the last file versions (5)** - lets you clean up all versions of the files, except for the most recent one. Clean Up Action on Site Storage Metrics Report
+    * **All but the last file versions (5)** - lets you clean up all versions of the files, except for the most recent one.
 
 :::info
 **Please note**: Completing the cleanup action from the Storage Metrics report cleans up all files located at the selected site or sites. Freeing up space for one or more specific files on the site is possible via the [Site Storage Metrics](#clean-up-action-on-site-storage-metrics-report) and [File Storage Details](#clean-up-action-on-site-storage-metrics-report) reports.
@@ -209,9 +251,12 @@ There are three ways to clean up the storage space across your sites.
 
   * **Selecting the site (4)**, or the files included in the site, and clicking the **Clean Up File Versions button (5)**, located on the right side of the screen under the **Manage section**. 
 
-![Site Storage Metrics Report- Clean Up File Versions](../../static/img/optimize-storage-site-storage-metrics-report-cleanup.png)
+![Site Storage Metrics Report- Clean Up File Versions](../../static/img/optimize-storage-site-storage-metrics-report-cleanup-1.png)
 
-Once you click the **Clean Up button** on the File Version Cleanup tile or the **Clean Up File Versions button** in the Manage section, a **Clean Up File Versions pop-up opens (1)**.
+Once you click the **Clean Up button** on the File Version Cleanup tile or the **Clean Up File Versions button** in the Manage section.
+  * The **Clean Up File Versions dialog modal opens (1)** where you can **choose how many file versions to keep (2)**:
+    * **All but the last file version** - keeps only the most recent version and removes all older ones
+    * **All but the last (enter amount) file versions** - enter the number of most recent versions you want to keep in the box, and older versions are removed
   * To permanently delete the file(s), check the **Permanently delete checkbox (2)**; doing this instantly frees up space for your site.
     * If the checkbox is not selected, the file(s) are sent to the site's Recycle bin for the defined retention period; doing this does not instantly free up space for your site, and the space is only cleared once the file(s) are removed from the recycle bin. 
   * **Type Clean Up (3)** in the available space to proceed.
@@ -243,3 +288,14 @@ From there:
 
 You can also manage storage directly from SharePoint by clicking the **link in the Storage Metrics URL column**. 
   * The SharePoint site-specific Storage Metrics report opens in your browser.
+
+
+## How Deleting and Archiving Affect Storage
+
+Deleting and archiving affect your storage differently. Deleting removes content to free up space, while archiving keeps your content available but moves it out of your active storage.
+
+| Action | What happens to the content | Effect on your active storage | Effect on the site's Size and % of Limit |
+|---|---|---|---|
+| **Delete a site** | The site is kept in the site collection recycle bin, then permanently deleted | Stops counting towards your active storage once the deletion is processed, which can take up to around 48 hours | Not applicable once the site is removed |
+| **Delete files** | Files are sent to the site's recycle bin, then permanently removed once it is emptied or the retention period expires | Freed once the files leave the recycle bin; while they stay in the recycle bin they still consume storage | Reduced once the files are permanently removed |
+| **Archive files** | Files stay in the document library in cold storage and must be reactivated before they can be opened | No longer counts towards your active storage quota | Unchanged — archived files still count towards the site's Size and % of Limit |

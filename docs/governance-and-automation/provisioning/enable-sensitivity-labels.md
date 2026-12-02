@@ -4,21 +4,25 @@ description: This article explains how to enable the usage of sensitivity labels
 
 # Enable Sensitivity Labels
 
-In order to use sensitivity labels when creating provisioning templates, the following requirements need to be met:
-* **Sensitivity labels are created and published** in [Microsoft compliance center](https://compliance.microsoft.com/informationprotection?viewid=sensitivitylabels)
-  * [Click here to learn how to create and configure sensitivity labels and their policies.](https://docs.microsoft.com/en-us/microsoft-365/compliance/create-sensitivity-labels?view=o365-worldwide)
-* **Sensitivity labels are enabled for containers - Microsoft Teams sites, Microsoft 365 groups, and SharePoint sites**
-  * [Use this article to help you enable sensitivity labels for containers](https://docs.microsoft.com/en-us/microsoft-365/compliance/sensitivity-labels-teams-groups-sites?view=o365-worldwide#enable-this-preview-and-synchronize-labels)
+Sensitivity labels classify and protect workspaces when users create them through provisioning workflows. To use sensitivity labels in Syskit Point, complete the setup steps in both Microsoft and Syskit Point.
+
+**In Microsoft** — complete these steps first:
+* **Sensitivity labels are created and published** in the [Microsoft Purview compliance portal](https://compliance.microsoft.com/informationprotection?viewid=sensitivitylabels)
+  * [Learn how to create and configure sensitivity labels and their policies](https://docs.microsoft.com/en-us/microsoft-365/compliance/create-sensitivity-labels?view=o365-worldwide)
+* **Sensitivity labels are enabled for containers** — Microsoft Teams sites, Microsoft 365 groups, and SharePoint sites
+  * [Learn how to enable sensitivity labels for containers](https://docs.microsoft.com/en-us/microsoft-365/compliance/sensitivity-labels-teams-groups-sites?view=o365-worldwide#enable-this-preview-and-synchronize-labels)
+
+:::warning
+**Please note!**  
+Sensitivity label changes can take up to 24 hours to replicate across all apps and services.
+:::
+
+**In Syskit Point:**
 * **A service account is connected to Syskit Point**
 
 The connected service account enables Syskit Point to:
 * **Collect existing sensitivity labels**
 * **Apply sensitivity labels when creating new workspaces with provisioning workflows**
-
-:::warning
-**Please note!**  
-The sensitivity label changes can take up to 24 hours to replicate in all apps and services.
-:::
 
 ## Service Account Requirements
 When preparing a service account for Syskit Point, consider the following requirements:
@@ -38,6 +42,23 @@ To successfully **provision sensitivity labels onto newly created workspaces** w
 :::
 
 Learn more about how to set up multifactor authentication for Microsoft 365 by taking a look at [this Microsoft article](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/set-up-multi-factor-authentication?view=o365-worldwide)
+
+## Sensitive Files
+
+:::warning
+**Please note!**  
+For sensitive files to be detected and shown in Syskit Point reports, you need to configure this in the Settings of Syskit Point.
+:::
+
+To enable sensitive files being shown in reports, **go to Settings**.
+
+* Under **General**, navigate to the **Sensitive Content section (1)**
+* **Click the arrow (2)** to open the selection box where you can **check the box for the sensitivity labels** you want included in sensitive files reports
+  * Selecting sensitivity labels lets you appropriately tag content you consider sensitive
+  * Content marked with this label is shown in reports that display sensitive content
+* **Click Save (3)** to finalize your selection
+
+![Settings - Sensitive Content](/img/copilot-readiness-tile-sensitive-files.png)
 
 ## Next Steps
 
