@@ -54,7 +54,7 @@ description: This article lists new features, improvements, and bug fixes in the
     * For password-protected Anyone links, `(password protected)` is added after the value, for example, `can view (password protected)`.
 
 * **Syskit Point collaborators who also have the Global Viewers role can now run actions in tasks assigned to them.**
-  * In their **Workspace Review** tasks and policy violation tasks, they can run the actions available to collaborators on the workspaces they own, and complete the review.
+  * In their **Workspace Review** tasks and policy vulnerability tasks, they can run the actions available to collaborators on the workspaces they own, and complete the review.
   * Access Review tasks are not affected by this change.
   * Outside of these tasks, they keep read-only access in Syskit Point.
 

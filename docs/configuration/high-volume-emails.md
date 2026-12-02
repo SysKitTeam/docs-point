@@ -33,7 +33,7 @@ High Volume Email is a **paid Microsoft 365 service** that you need to set up in
 When High Volume E-mails are enabled, **the following e-mails are always sent through HVE**:
 * **Workspace Review e-mails**, including reviews started automatically by Workspace Review policies and reviews started manually with the **Start Now** or **Request Workspace Review** actions
 * **Reminder and escalation e-mails** for Workspace Review tasks; [learn more about reminders and escalations here](../governance-and-automation/workspace-review/reminders-and-escalations.md)
-* **Policy violation e-mails** sent to collaborators when task delegation is enabled for a policy
+* **policy vulnerability e-mails** sent to collaborators when task delegation is enabled for a policy
 * **Workspace Review completed e-mails** sent once Workspace Review tasks are completed
 
 **Scheduled reports** and all other e-mails sent by Syskit Point **are not sent through HVE** and are still sent using the selected Exchange Online or SMTP method.
