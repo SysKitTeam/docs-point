@@ -13,14 +13,14 @@ In this article, you can find out **how and where to get your 21 days of Syskit 
 This article shows how to get a free trial of the Syskit Point solution as a service. If your company policies require using a self-hosted solution, please [contact us](https://www.syskit.com/company/contact-us) to acquire a trial key.
 :::
 
-Getting started with Syskit Point Cloud has two steps:
+You can get started with Syskit Point Cloud in two steps:
 
-1. [**Sign up and explore Syskit Point with demo data**](demo-data.md) - no Microsoft 365 tenant or admin consent needed; get access immediately with any email.
-2. **Connect your Microsoft 365 tenant** to start your 21-day free trial with your own data - requires Global Admin consent.
+1. [**Sign up and explore Syskit Point with demo data**](demo-data.md) using your email address or Microsoft work account - no tenant connection or administrator consent is needed.
+2. **Connect your Microsoft 365 tenant** to start a 21-day free trial with your own data - a Global Administrator must grant consent.
 
 ## Sign Up and Access Demo Data
 
-Before connecting your tenant, you first need to sign up and access Syskit Point with demo data.
+Before connecting your tenant, sign up for a Syskit account. You can explore Syskit Point with demo data before starting your trial.
 
 [Follow the steps in the Demo Data article to sign up.](demo-data.md)
 
@@ -30,18 +30,18 @@ Once you have access to Syskit Point, return here and continue with the Connect 
 
 :::warning
 **Please note!**&#x20;
-We recommend Global Administrators perform the initial connection since consent is required multiple times during the initial setup process, giving Syskit Point permissions to collect your Microsoft 365 tenant data.
+A Global Administrator must grant consent during the initial connection. This gives Syskit Point permissions to collect your Microsoft 365 tenant data.
 :::
 
 To connect with your tenant:
 
-* Navigate to [Syskit Point with demo data](https://demo.syskit.com/) acquired in the previous step
-* Click the **Connect Tenant button(1)** 
+* Navigate to [Syskit Point with demo data](https://demo.syskit.com/) and sign in if necessary
+* In the demo banner, click **Connect Tenant (1)**
 
 ![Connect Tenant](../../static/img/free-trial-connect-tenant.png)
 
 The Subscriptions portal opens, where you will be guided through the initial connection.
-If you are not signed in to the Subscriptions portal, **sign in with your account created during sign-up (1)**.
+If you are not signed in to the Subscriptions portal, click **Sign in (1)** and use the same account you used to access demo data.
 
 ![Sign In](../../static/img/free-trial-subscriptions-sign-in-aad-b2c.png)
 

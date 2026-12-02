@@ -6,9 +6,11 @@ description: >-
 
 # Manage Syskit Point Subscriptions
 
-Once you have your Syskit Point free trial, you can manage the state of your Point Cloud subscriptions at the [**Syskit Point Subscriptions Portal**](https://subscriptions.syskit.com/).
+Once you have started your Syskit Point free trial, you can view your Syskit Point Cloud subscription in the [**Syskit Point Subscriptions Portal**](https://subscriptions.syskit.com/).
 
-The **My Subscriptions** portal provides insight into the current state of your subscription and allows you to modify or upgrade it.
+If you are exploring demo data, [connect your tenant](free-trial.md#connect-your-tenant) to start a free trial with your own data.
+
+The **My Subscriptions** portal provides insight into the current state of your subscription.
 
 In this article, you will find information on the following:
 
@@ -38,12 +40,12 @@ To purchase the subscription, complete the following steps:
 
 ![Syskit Point Subscriptions - Sign in](../../static/img/purchasing-syskit-point-subscriptions.png)
 
-**Syskit Sign in screen opens**, where you can either:
+The **Welcome** screen opens. Use the same sign-in method you used to start your trial:
 
-* **Sign in with your Syskit credentials (1)** - created in the [process of acquiring Syskit Point with demo data](demo-data.md#get-syskit-point-with-demo-data); or
-* **Sign in with Microsoft Work Account (2)** - used to [connect your Microsoft 365 tenant to get the free trial](free-trial.md#connect-your-tenant)
+* Enter your email address, click **Continue**, and follow the prompts; or
+* Click **Continue with Microsoft Work Account** and sign in with your Microsoft work account
 
-![Syskit Sign in](../../static/img/purchasing-syskit-point-syskit-sign-in.png)
+![Syskit Subscriptions sign-in screen](../../static/img/set-up-point-cloud/point-cloud-subscriptions-sign-in.png)
 
 After signing in, a new screen opens showing **information about your Syskit Point subscription**.
 
@@ -63,11 +65,8 @@ The **Subscription section (1)** is where you can purchase your subscription and
 
 Your preferences for the following information need to be selected:
 
-* **Select a Plan (2)** - clicking on it opens a drop-down menu where you can select which subscription plan suits you best:
-* Syskit Point - Management Plan
-* Syskit Point - Security and Compliance Plan
-* Syskit Point - Governance Plan
-* If you are unsure which subscription suits your needs, clicking the **Compare Plans button (3)** underneath opens the [Pricing page](https://www.syskit.com/products/point/pricing/) with more details on each plan
+* **Select a Plan (2)** - select the subscription plan that suits your needs
+  * For current plan details, click **Compare Plans (3)** or visit the [Pricing page](https://www.syskit.com/products/point/pricing/)
 * **Billing Cycle (4)**
   * Annually
 * **Currency (5)** - clicking on it opens a drop-down menu where you can select the currency in which you want to be charged:
@@ -187,9 +186,8 @@ Once the invitation is sent, the user gets an e-mail invitation to become a Subs
 
 The user needs to click the **Accept Invite (1)** button to join the subscriptions portal.
 
-* The user needs to fill out the form that pops up.
-  * Their e-mail is automatically filled out, but the user needs to specify their display name and set up their password for the subscriptions portal.   
-* After filling out and submitting the requested details, the Subscriptions Portal opens, where the user can manage the Syskit Point subscription.
+* Follow the prompts to sign in or complete account setup.
+* After accepting the invitation, the Subscriptions Portal opens, where the user can manage the Syskit Point subscription.
 
 ![Syskit Point Subscription - Manage Subscription Admins - Invite User](../../static/img/syskit-point-subscriptions-manage-sub-admins-invite-accept.png)
 

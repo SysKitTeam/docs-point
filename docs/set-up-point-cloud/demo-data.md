@@ -4,7 +4,7 @@ description: This article provides a step-by-step guide on how to explore Syskit
 
 # Explore Syskit Point with Demo Data
 
-Syskit Point lets you explore its features immediately with demo data — no Microsoft 365 tenant connection or Global Admin consent needed. Sign up with any email and get started right away.
+Syskit Point lets you explore its features with demo data without connecting a Microsoft 365 tenant or granting Global Administrator consent. Sign up with your email address or Microsoft work account. No credit card is required.
 
 When you're ready to try Syskit Point with your own organization's data, follow the [Free Trial article](free-trial.md) to connect your tenant.
 
@@ -12,48 +12,26 @@ When you're ready to try Syskit Point with your own organization's data, follow 
 
 Syskit Point with demo data enables you to explore the main features and capabilities without connecting your Microsoft 365 tenant. With demo data, you can:
 
-* Browse the full workspace inventory (Sites, Teams, Microsoft 365 Groups, OneDrive)
-* Run reports and explore the Security & Compliance dashboard
-* Navigate governance tasks and see how Access Review and policy workflows look
+* Browse a sample inventory of Sites, Teams, Microsoft 365 Groups, and OneDrive
+* Explore reports, dashboards, and governance workflows
 * Get familiar with the Syskit Point interface before connecting your real environment
 
 :::info
 **Please note!**\
-The following is not available when using demo data:
-* **Syskit Point settings** - connect your Microsoft 365 tenant to access settings
-* **Running actions** - connect your Microsoft 365 tenant to perform actions
+The following limitations apply when using demo data:
+* **Settings** are unavailable
+* **Actions** cannot be run; attempting to run an action prompts you to connect your tenant
 :::
 
 To get started:
-* **Navigate to the [Free Trial start page](https://www.syskit.com/products/point/free-trial/)**
-* **Click the Start a Free Trial button**; you are redirected to a Sign Up form 
-* **Enter your e-mail (1)**
-* **Click the Send verification code button (2)**
 
-![Sign Up Form](../../static/img/free-trial-sign-up.png)
+1. Go to the [Syskit Point free trial page](https://www.syskit.com/products/point/free-trial/).
+2. On the **Create Your Account** screen, choose one of the following:
+   * Enter your email address, click **Continue**, and follow the sign-up prompts
+   * Click **Continue with Microsoft Work Account** and complete the Microsoft sign-in
+   * If you already have an account, click **Log in**
+3. Complete any additional sign-up prompts. Syskit Point opens with demo data.
 
-You will receive an e-mail with the verification code.
+![Create your Syskit account](../../static/img/set-up-point-cloud/point-cloud-sign-up-auth.png)
 
-![Verification Code](../../static/img/free-trial-verification-code.png)
-
-Copy the verification code and return to the Sign Up form:
-* **Paste the received verification code (1)**
-* **Click Verify code (2)** to continue
-  * Use the Send new code button if the prior verification code expires
-
-![Verify Code](../../static/img/free-trial-verify-code.png)
-
-Next, provide information in the Sign Up form:
-* **Define and confirm your password**
-  * The sign-up results in a Syskit account that only you can access with the defined password
-* **Enter your first and last name**
-* **Enter the number of Microsoft 365 users in your company**
-* **Agree to the terms of service and privacy policy**
-* **Click Sign Up to finish**
-  * Note that all fields are required
-
-![Sign Up Information](../../static/img/free-trial-sign-up-information.png)
-
-After a successful sign up, **the Syskit Point web app opens, showing demo data**. You can browse through Syskit Point with demo data for as long as you'd like.
-
-Once you're ready to try Syskit Point with your own data and start your 21-day free trial, [follow the steps in the Free Trial article to connect your tenant](free-trial.md).
+When you're ready to try Syskit Point with your own data, click **Connect Tenant** in the demo banner and [follow the steps to start your free trial](free-trial.md#connect-your-tenant).
