@@ -9,6 +9,8 @@ title: Free Trial Limits
 
 In this article, you can find information on the **limitations when using Syskit Point during your trial period**.
 
+These limits apply after you connect your Microsoft 365 tenant and start the free trial. For the separate limitations of demo data, see [Explore Syskit Point with Demo Data](demo-data.md).
+
 ## Free Trial Limits
 
 With the Syskit Point Cloud trial, you will receive **21 days of free usage of the Syskit Point Governance plan**. During that time, you'll be able to **explore everything Syskit Point offers and see what makes it the best governance and security software for Microsoft 365**. 
@@ -25,7 +27,7 @@ In the Syskit Point web app, you will notice the **trial banner** located at the
 Here you can find the following:
 
 * **The amount of time that is left for your free trial (1)** out of the 21 available days
-* **Buy Now button (2)** redirects you to the Subscriptions portal, where you can purchase a Point Cloud subscription, manage your subscription, and add additional administrators to help you with subscription management.
+* **Buy Now button (2)** redirects you to the Subscriptions portal, where you can purchase a Syskit Point Cloud subscription. For subscription management information, see [Manage Syskit Point Subscriptions](syskit-point-subscriptions.md).
 
 ![Syskit Point - Trial Banner](../../static/img/free-trial-limits-trial-banner.png)
 

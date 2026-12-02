@@ -1,10 +1,10 @@
 ﻿---
-description: This article shows an overview of all steps to take to try out and purchase Syskit Point Cloud.
+description: Learn how to explore Syskit Point Cloud with demo data, start a free trial, and purchase a subscription.
 ---
 
 # Overview
 
-The Syskit Point Cloud subscription enables you to launch Syskit Point as a service, and there are a few steps to go through to activate your Syskit Point subscription. 
+Explore Syskit Point Cloud using demo data without connecting a Microsoft 365 tenant. When you're ready to use your own data, connect your tenant to start a 21-day free trial.
 
 For more details on the differences between the available subscription plans, please visit our [pricing page](https://www.syskit.com/products/point/pricing/).
 
@@ -20,8 +20,10 @@ Syskit Point supports Microsoft 365 Government Community Cloud (GCC) and GCC Hig
 
 ## Getting Started
 
+* [Explore Syskit Point with Demo Data](demo-data.md)
+   * Sign up with your email address or Microsoft work account to explore demo data without connecting a tenant or granting administrator consent
 * [Syskit Point Trial](free-trial.md)
-   * Start your free trial for access to 21 days of Syskit Point 
+   * Connect your Microsoft 365 tenant to start a 21-day trial with your own data; Global Administrator consent is required
    * In this step, you get all Syskit Point resources - no additional resources or migrations are needed when you decide to purchase a Syskit Point Cloud subscription
 * [Trial Limits](free-trial-limits.md)
    * This article lists the limitations of Syskit Point during your 21-day trial period
