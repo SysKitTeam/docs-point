@@ -39,7 +39,7 @@ If the Blocked Shadow Users option was selected for this policy, after clicking 
   * **Username (4)** - the e-mail for the user
   * **Department (5)** - the department of the user
   * **Is Deleted (6)** - whether the user was deleted
-  * **Recommendation (7)** - this section provides a recommendation from Syskit Point on what actions should be taken if any notable recommendations can be made. The following recommendations could be suggested:
+  * **Recommendation (7)** - provides a recommendation from Syskit Point on what actions should be taken. The column is shown next to the actions only when at least one item in the section has a recommendation, and items with a recommendation are listed first by default. The following recommendations could be suggested:
     * **Remove Blocked User** - a blocked user is someone whose sign-in access has been disabled by an admin. Blocked users cannot log in, and you can safely remove them from your workspace 
 * **View Access (8)** action
   * Clicking this action opens the Access Details screen for this user, where you can:
@@ -65,13 +65,13 @@ If the Inactive External Shadow Users option was selected for this policy, after
 * The columns available are: 
   * **Name (3)** - the name of the user
   * **Username (4)** - the e-mail for the user
-  * **Department (7)** - the department of the user
+  * **Department (5)** - the department of the user
   * **Is Deleted (6)** - whether the user was deleted
-  * **Recommendation (8)** - this section provides a recommendation from Syskit Point on what actions should be taken if any notable recommendations can be made. The following recommendations could be suggested:
+  * **Recommendation (7)** - provides a recommendation from Syskit Point on what actions should be taken. The column is shown next to the actions only when at least one item in the section has a recommendation, and items with a recommendation are listed first by default. The following recommendations could be suggested:
     * **Remove Inactive External User** - an inactive external user is a shadow user outside your organization without any activity in the last 2 days
-* **View Access (9)** action
+* **View Access (8)** action
   * Clicking this action opens the Access Details screen for this external user, where you can **Remove User Access**
-* **Remove Access (11)** action
+* **Remove Access (9)** action
   * Clicking this action removes the user's access to the workspace
 
 **Selecting more than one users** lets you perform these two actions on multiple users at once.
@@ -94,7 +94,7 @@ Clicking Next opens the **Review All Shadow Users** section. On this screen, the
   * **Username (3)** - the e-mail for the shadow user or workspace
   * **Department (4)** - the department of the shadow user
   * **Is deleted (5)** - whether the user or workspace is deleted
-  * **Recommendation (6)** - this section provides a recommendation from Syskit Point on what actions should be taken if there are any notable recommendations to be made. The following recommendations could be suggested:
+  * **Recommendation (6)** - provides a recommendation from Syskit Point on what actions should be taken. The column is shown next to the actions only when at least one item in the section has a recommendation, and items with a recommendation are listed first by default. The following recommendations could be suggested:
     * **Remove Blocked Users** - these are shadow users whose sign-in has been disabled by an admin. They cannot log in, but you should remove their access to the workspace content to maintain a clean environment. 
     * **Remove Deleted Users** - these are shadow users who are deleted by an admin. They cannot log in, but you should remove their access to the workspace content to maintain a clean environment. 
     * **Remove Inactive External Users** - these are shadow users outside your organization who have not been active in the last 90 days. 
