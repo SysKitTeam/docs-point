@@ -26,7 +26,7 @@ The section shows the number of agents by type - **Copilot Studio**, **SharePoin
 * **Shared** - agents that have been shared with other users
 * **Ownerless** - agents whose owner is no longer an active user
   * Clicking the count opens the Agents Inventory report on the **Ownerless agents** view, where you can set up the [Ownerless agents automation](ai-agents-and-apps-automation.md)
-* **Inactive agents** - agents that are no longer being used
+* **Inactive agents** - agents with no activity in the last 90 days
   * If the number of inactive agents is not available yet, the tile shows the date when it will become available
 * **Sensitive** - agents that reference sensitive content through their knowledge sources
 

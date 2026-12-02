@@ -34,7 +34,7 @@ If the Blocked Members option was selected for this policy, after clicking the R
   * **Role (5)** - the role of the user in the workspace
   * **Department (7)** - the department of the user
   * **Last Tenant Logged In (6)** - last date the tenant with the user was logged in
-  * **Recommendation (8)** - this section provides a recommendation from Syskit Point on what actions should be taken if any notable recommendations can be made. The following recommendations could be suggested:
+  * **Recommendation (8)** - provides a recommendation from Syskit Point on what actions should be taken. The column is shown next to the actions only when at least one item in the section has a recommendation, and items with a recommendation are listed first by default. The following recommendations could be suggested:
     * **Remove Blocked Members** - a blocked member is someone whose sign-in access has been disabled by an admin. Blocked members cannot log in, and you can safely remove them from your workspace 
 * **Promote to Owner (9)** action
   * Clicking this action promotes the user from member status to owner status
@@ -61,7 +61,7 @@ If the Inactive Guests option was selected for this policy, after clicking Next,
   * **Role (5)** - the role of the user in the workspace
   * **Department (6)** - the department of the user
   * **Last Tenant Logged In (7)** - last date the tenant with the user was logged in
-  * **Recommendation (8)** - this section provides a recommendation from Syskit Point on what actions should be taken if any notable recommendations can be made. The following recommendations could be suggested:
+  * **Recommendation (8)** - provides a recommendation from Syskit Point on what actions should be taken. The column is shown next to the actions only when at least one item in the section has a recommendation, and items with a recommendation are listed first by default. The following recommendations could be suggested:
     * **Remove Inactive Guests** - An inactive guest user is someone outside your organization who was inactive during the period defined in the Inactive Guest Users policy 
 * **Remove from Group (9)** action
   * Clicking this action removes the user from the workspace
@@ -88,7 +88,7 @@ Clicking Next opens the Review All Members section. On this screen, the followin
   * **Role (5)** - the role of the user in the workspace
   * **Last Tenant Logged In (6)** - last date the tenant with the user was logged in
   * **Department (7)** - the department of the user
-  * **Recommendation (8)** - this section provides a recommendation from Syskit Point on what actions should be taken if any notable recommendations can be made. The following recommendations could be suggested:
+  * **Recommendation** - provides a recommendation from Syskit Point on what actions should be taken. The column is shown next to the actions only when at least one item in the section has a recommendation, and items with a recommendation are listed first by default. The following recommendations could be suggested:
     * **Remove Blocked Members** - a blocked member is someone whose sign-in access has been disabled by an admin. Blocked members cannot log in, and you can safely remove them from your workspace. 
     * **Remove Inactive Guests** - An inactive guest user is someone outside your organization who was inactive during the period defined in the Inactive Guest Users policy. 
 * **Promote to Owner (9)** action

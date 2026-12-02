@@ -121,30 +121,57 @@ In the following table, you can find all predefined properties and operators cur
   | Workspaces property | Operator(s) | Value |
   | ----- | ----- | ----- | 
   | Created | After, Before, Between | Select date in date picker |
-  | Data Location | Equals, Not Equals, Starts With, Contains | Enter text |
-  | Department | Is set to | Select one or multiple departments from available values | 
+  | Data Location | Equals, Not Equals, Starts With, Contains, Does Not Contain | Enter text |
+  | Department | Is set to, Is not set to | Select one or multiple departments from available values | 
+  | Hub Site | Equals, Not Equals | Select one or multiple hub sites from available values |
+  | Last Activity | After, Before, Between, Within the Last, Not Within the Last | For After, Before, and Between, select date in date picker; for Within the Last and Not Within the Last, enter a number and select `Days`, `Months`, or `Years` |
   | Last Review Date | After, Before, Between, Within the Last, Not Within the Last | For After, Before, and Between, select date in date picker; for Within the Last and Not Within the Last, enter a number and select `Days`, `Months`, or `Years` |
-  | Lock State | Is set to | Select one or more of the following values: `Unlocked`, `Read-only`, `Locked` |
-  | Name | Equals, Not Equals, Starts With, Contains | Enter text |
-  | Number of Admins | Is Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
-  | Number of Anonymous Links | Is Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
-  | Number of Company-Wide Links | Is Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
-  | Number of Guest Users | Is Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number | 
-  | Number of Inactive Guests | Is Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
-  | Number of Items shared externally | Is Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
-  | Number of Items shared with Everyone | Is Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
-  | Number of Owners | Is Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
-  | Number of Sensitive Anonymous Links | Is Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
-  | Number of Sensititve Company-Wide Links | Is Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
-  | Number of Sensitive Files | Is Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
-  | Number of Shadow Users | Is Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
+  | Lock State | Is set to, Is not set to | Select one or more of the following values: `Unlocked`, `Read-only`, `Locked` |
+  | Name | Equals, Not Equals, Starts With, Contains, Does Not Contain | Enter text |
+  | Number of Admins | Equal, Not Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
+  | Number of Anonymous Links | Equal, Not Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
+  | Number of Company-Wide Links | Equal, Not Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
+  | Number of Guest Users | Equal, Not Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number | 
+  | Number of Inactive Guests | Equal, Not Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
+  | Number of Items shared externally | Equal, Not Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
+  | Number of Items shared with Everyone | Equal, Not Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
+  | Number of Owners | Equal, Not Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
+  | Number of Sensitive Anonymous Links | Equal, Not Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
+  | Number of Sensitive Company-Wide Links | Equal, Not Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
+  | Number of Sensitive Files | Equal, Not Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
+  | Number of Shadow Users | Equal, Not Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal | Enter a number |
+  | Owner Company Name | Includes Any Of, Are All Within, Includes None Of | Select one or multiple values from available values |
+  | Owner Country or Region | Includes Any Of, Are All Within, Includes None Of | Select one or multiple values from available values |
+  | Owner Department | Includes Any Of, Are All Within, Includes None Of | Select one or multiple values from available values |
+  | Owner Job Title | Includes Any Of, Are All Within, Includes None Of | Select one or multiple values from available values |
   | Owners | Includes Any Of, Includes None Of, Includes All Of | Search and select one or multiple users |
-  | Privacy | Is set to | Select from the available values: `Private`, `Public` |
-  | Risk Severity | Is set to | Select one or more of the available values: `High Risk`, `Medium Risk`, `Low Risk`, `Healthy` |
-  | Sensitivity Label | Is set to | Select one or multiple sensitivity labels from available values |
-  | Sharing Settings | Is set to | Select one or more of the available values: `Only people in your organization`, `New and existing guests`, `Anyone`, `Existing guest only` |
-  | URL | Equals, Not Equals, Starts With, Contains | Enter text |
-  | Workspace Type | Is set to | Select one or more of the available values: `Security Group`, `Distribution List`, `Mail-Enabled Security Group`, `Microsoft 365 Group`, `Microsoft Teams`, `SharePoint Site`, `OneDrive`, `Microsoft 365 Group with Viva Engage`, `Private Channel` |
+  | Privacy | Is set to, Is not set to | Select from the available values: `Private`, `Public` |
+  | Primary Contact | Includes Any Of, Includes None Of | Search and select one or multiple users |
+  | Project | Equals, Not Equals, Starts With, Contains, Does Not Contain | Enter text |
+  | Secondary Contact | Includes Any Of, Includes None Of | Search and select one or multiple users |
+  | Sensitivity Label | Is set to, Is not set to | Select one or multiple sensitivity labels from available values |
+  | Sharing Settings | Is set to, Is not set to | Select one or more of the available values: `Only people in your organization`, `New and existing guests`, `Anyone`, `Existing guest only` |
+  | URL | Equals, Not Equals, Starts With, Contains, Does Not Contain | Enter text |
+  | Workspace Type | Is set to, Is not set to | Select one or more of the available values: `Security Group`, `Distribution List`, `Mail-Enabled Security Group`, `Microsoft 365 Group`, `Microsoft Teams`, `SharePoint Site`, `OneDrive`, `Microsoft 365 Group with Viva Engage`, `Private Channel` |
+
+:::info
+**The Does Not Contain and Is not set to operators** also match workspaces that don't have a value set for the property. For example, **Department Is not set to Finance** also applies to workspaces without a department.
+:::
+
+When using the **Hub Site** condition, note the following:
+* Only sites directly associated with the selected hub site match the condition
+* The hub site itself also matches the condition
+
+When using the **Last Activity** condition, note the following:
+* The last activity is the later of the site activity and the Microsoft 365 group activity of the workspace
+* **Not Within the Last** also matches workspaces with no recorded activity
+
+When using the **Owner Department**, **Owner Job Title**, **Owner Company Name**, and **Owner Country or Region** conditions, note the following:
+* The values are taken from the Microsoft Entra ID attributes of the workspace owners
+* **Includes Any Of** - the condition is met if at least one workspace owner has one of the selected values
+* **Are All Within** - the condition is met if all workspace owners have one of the selected values
+* **Includes None Of** - the condition is met if none of the workspace owners have any of the selected values
+* Owners without a value for the attribute are not counted as matching any of the selected values
 
 
 :::warning 
@@ -162,12 +189,12 @@ Additionally, the following custom metadata types and related operators are supp
 
   | Custom Metadata Type | Operator(s) |
   |-----|-----|
-  | Text | Equals, Not Equals, Starts With, Contains |
+  | Text | Equals, Not Equals, Starts With, Contains, Does Not Contain |
   | Date | After, Before, Between |
-  | Boolean (Yes/No) | Is set to |
-  | Number | Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal |
-  | Dropdown  | Select one or multiple options |
-  | People | Search and select one or multiple users |
+  | Boolean (Yes/No) | Is set to, Is not set to |
+  | Number | Equal, Not Equal, Greater Than, Greater Than or Equal, Less Than, Less Than or Equal |
+  | Dropdown  | Is set to, Is not set to; select one or multiple options |
+  | People | Includes Any Of, Includes None Of; search and select one or multiple users |
 
 ## Priority and Priority Overrides
 
