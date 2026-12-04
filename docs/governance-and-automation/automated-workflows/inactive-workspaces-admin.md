@@ -40,18 +40,18 @@ The **Edit Policy** dialog opens where you can:
 * **Enable Task Delegation (9)** by clicking the toggle next to it
     * **Select the actions that owners can perform when they receive a task (10)**:
         * **Keep**
-            * This action is visible by default, and if the workspace is kept, it won't be marked as inactive for the period defined in the first step
+            * This action is visible by default, and if the workspace is kept, it won't be marked as inactive for the Keep period defined in step 4
         * **Archive**
             * If this action is selected and the workspace is archived, it can still be restored later
         * **Delete**
             * If this action is selected, and a workspace is deleted, it can be restored from the recycle bin within 93 days, after which it is deleted for good
     * **Enter the number of total work days reviewers have to complete the task (11)**:
-        * **Click the checkbox if you want a reminder sent (12)** 3 work days before the due date 
+        * **Click the checkbox if you want a reminder sent (12)** 3 work days before the due date; an additional reminder is sent 1 work day before the due date
         * **Select what Syskit Point should do if owners do not resolve this task until the due date (13)**:
             * Perform no action
             * Automatically Archive
             * Automatically Delete
-* Review your policy on the **Summary step (14)** which includes an overview of the policy configuration you selected along with the outcome of options such as task delgation if selected, and any changes made to the policy settings 
+* Review your policy on the **Summary step (14)** which includes an overview of the policy configuration you selected along with the outcome of options such as task delegation if selected, and any changes made to the policy settings 
 * Click **Finish (15)** once you are done with the policy configuration   
 
 ![Edit Policy Dialog - Step 1](../../../static/img/inactive-workspaces-admin-edit-step-1.png)
@@ -102,7 +102,7 @@ To decide whether something is inactive in your Microsoft 365 environment, we co
 
 The following types of activity are checked to determine if a workspace is inactive:
 
-* **SharePoint activity** - collected via Microsoft 365 audit logs. **The last activity is based on the latest date when a file was viewed, edited, or downloaded**.
+* **SharePoint activity** - collected via Microsoft 365 audit logs. **The last activity is based on the latest date when a page or file was viewed, or a file was uploaded or downloaded**.
 * **Exchange activity** - collected via Microsoft 365 Groups activity report available in the Microsoft 365 admin center. **The last activity is based on the latest date when an email was delivered to a group**.
 * **Viva Engage activity** - the collection is also accomplished through the Microsoft 365 admin center usage report for Viva Engage Groups activity. **The last activity is based on the latest date when a message was read, posted, or liked by the group**.
 * **Microsoft Teams** - activity is collected using protected APIs in Microsoft Graph. **The last activity is based on the latest date when a message was posted or replied to**.
@@ -111,11 +111,10 @@ The following types of activity are checked to determine if a workspace is inact
 
 When using the Inactive Workspaces policy in Syskit Point, keep the following in mind:
  
-* **Vulnerabilities are NOT raised for the first 10 days** after Syskit Point is first connected to your tenant.
 * **Only Alive workspaces are checked** (Archived and Deleted workspaces are ignored)
 * **Vulnerabilities are NOT raised for sites that have not been fully synced** (discovered by Autodiscover but not synced by Site sync) 
 * **Audit logs collection needs to be working** without any issues 
-* **Vulnerabilities are NOT raised for recently created sites**
+* **Vulnerabilities are NOT raised for recently created sites** (sites created within the inactivity period defined in the policy)
 
 
 :::warning
