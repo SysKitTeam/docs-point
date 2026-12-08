@@ -30,10 +30,23 @@ On the task overview screen, you can find information on what is expected of you
 **Please note the following:**
 * If there are no Sharing Links to report, this step in the review is automatically skipped. Each section that does not have data to report is automatically skipped. 
  
-* Since SharePoint does not allow deleting a hero/main link, you can only run the **Restrict Link Access** action on main links, which removes access for everyone except the people you shared the link with directly.
+* Each section has **one remove action** that works for all link types, including main links, classic links, and people with direct access.
+  * Since SharePoint does not allow deleting a hero/main link, the remove action changes main links to `Only people added`, so only the people you shared the file or folder with directly keep access. Other links are deleted.
   * [For more details, take a look at the Hero Links article.](../../reporting/hero-links.md)
 
 :::
+
+### Confirmation Dialog
+
+Clicking a remove action opens a confirmation dialog named after the action. Before you confirm, the dialog shows what will happen to the selected items, for example:
+
+* How many people and members of how many groups lose access to the files
+* How many links are deleted and stop working
+* How many main links change to `Only people added`
+
+Owners and people added directly keep their access.
+
+The progress notification and the **Actions** page show the name of the action you ran, for example, **Remove Anyone Access**.
 
 
 ## Remove Expired Links
@@ -42,7 +55,7 @@ After **clicking the Review button**, the Remove Expired Links section opens whe
 
 On this screen, you can find the following:
 
-* **Remove All (1)** action button next to the name of the workspace, which removes all expired links
+* **Remove Expired Links (1)** action button next to the name of the workspace, which removes all expired links in this section
 
 The columns available are: 
 
@@ -56,8 +69,9 @@ The columns available are:
 * **Link Created On (8)** - shows when the link was created
 * **Recommendation** - provides a recommendation from Syskit Point on what actions should be taken. The column is shown next to the actions only when at least one item in the section has a recommendation, and items with a recommendation are listed first by default. The following recommendation could be suggested:
    * **Expired Links** - expired sharing links are no longer valid. You can safely remove them to reduce clutter and keep your workspace clean and secure 
-* The **Remove Sharing Link (10)** action
-  * Clicking this action opens the Remove Sharing Link modal, where you need to confirm the removal of the sharing link
+* The **Remove Expired Link (10)** action
+  * Clicking this action opens the [confirmation dialog](#confirmation-dialog), where you need to confirm the removal of the expired link
+  * Since expired links already stopped working, no one loses access when you remove them
 
 The **Sharing link type** column, which shows whether a link is the main link of a file or folder or another type of link, is hidden by default but can be selected from the column chooser.
   
@@ -71,30 +85,28 @@ In the **Remove Unused Links** section, you can identify and remove **unused sha
 
 On this screen, you can find the following:
 
-* **Remove All (1)** action button next to the name of the workspace, which removes all unused links
-* **Restrict All (2)** action button, which restricts sharing on main links so that only people who were already added keep access
+* **Remove Unused Links (1)** action button next to the name of the workspace, which removes access through all unused links in this section, including main links
 
 The columns available are: 
 
-* **Name (3)** - the name of the content
-* **Accessible to (4)** - shows who can use the link
-* **Access (5)** - the level of access given through the link, for example, `can view`, `can view, but not download`, `can edit`, or `can upload files to the folder`; these are the same values as in the **Access level** column on the [Sharing Links report](../../reporting/external-sharing-reports.md#sharing-links)
+* **Name (2)** - the name of the content
+* **Accessible to (3)** - shows who can use the link
+* **Access (4)** - the level of access given through the link, for example, `can view`, `can view, but not download`, `can edit`, or `can upload files to the folder`; these are the same values as in the **Access level** column on the [Sharing Links report](../../reporting/external-sharing-reports.md#sharing-links)
   * For password-protected Anyone links, `(password protected)` is added after the value, for example, `can view (password protected)`
-* **Expiration Date (6)** - shows when the link is set to expire
-* **Last Used (7)** - the date the content was last used
+* **Expiration Date (5)** - shows when the link is set to expire
+* **Last Used (6)** - the date the content was last used
   * If a link has no usage date, a tooltip in this column explains why the date is missing
-* **Sensitivity Label (8)** - shows if there is a sensitivity label assigned to the content
-* **Link Created On (9)** - shows when the link was created
+* **Sensitivity Label (7)** - shows if there is a sensitivity label assigned to the content
+* **Link Created On (8)** - shows when the link was created
 * **Recommendation** - provides a recommendation from Syskit Point on what actions should be taken. The column is shown next to the actions only when at least one item in the section has a recommendation, and items with a recommendation are listed first by default. The following recommendation could be suggested:
    * **Unused Link** - unused links are links that haven't been used in the last 30 days
-* The **Remove Sharing Link (11)** action
-  * Clicking this action opens the Remove Sharing Link modal, where you need to confirm the removal of the sharing link
-* The **Restrict Link Access (12)** action, which restricts sharing so that only people who were already added keep access
+* The **Remove Unused Link (9)** action
+  * Clicking this action opens the [confirmation dialog](#confirmation-dialog), where you need to confirm the removal of access through the unused link
 
 :::info
 
 **Please note!**  
-Since SharePoint does not allow deleting a hero/main link, you can only run the **Restrict Link Access** action on main links, which removes access for everyone except the people you shared the link with directly.
+Since SharePoint does not allow deleting a hero/main link, the **Remove Unused Link** and **Remove Unused Links** actions change main links to `Only people added` instead of deleting them. Only the people you shared the file or folder with directly keep access.
 
 :::
 
@@ -122,12 +134,12 @@ The columns available are:
    * **Expired Link** - expired sharing links are no longer valid, so you can remove them to reduce clutter and keep your workspace clean and secure
    * **Unused Link** - unused links are links that haven't been used in the last 30 days
 * The **Remove Anyone Access (9)** action
-  * Clicking this action opens the Remove Sharing Link modal, where you need to confirm the removal of the sharing link
+  * Clicking this action opens the [confirmation dialog](#confirmation-dialog), where you need to confirm the removal of access for anyone using the link
 
 :::info
 
 **Please note!**  
-Since SharePoint does not allow deleting a hero/main link, you can only run the **Restrict Link Access** action on main links, which removes access for everyone except the people you shared the link with directly.
+Since SharePoint does not allow deleting a hero/main link, the **Remove Anyone Access** action changes Anyone main links to `Only people added` instead of deleting them. Only the people you shared the file or folder with directly keep access.
 
 :::
 
@@ -155,13 +167,13 @@ The columns available are:
    * **Expired Link** - expired sharing links are no longer valid, so you can remove them to reduce clutter and keep your workspace clean and secure
    * **Unused Link** - unused links are links that haven't been used in the last 30 days
 * The **Remove Organization Access (8)** action
-  * Clicking this action opens the Remove Sharing Link modal, where you need to confirm the removal of the sharing link
+  * Clicking this action opens the [confirmation dialog](#confirmation-dialog), where you need to confirm the removal of access for people in your organization using the link
 
 
 :::info
 
 **Please note!**  
-Since SharePoint does not allow deleting a hero/main link, you can only run the **Restrict Link Access** action on main links, which removes access for everyone except the people you shared the link with directly.
+Since SharePoint does not allow deleting a hero/main link, the **Remove Organization Access** action changes organization-wide main links to `Only people added` instead of deleting them. Only the people you shared the file or folder with directly keep access.
 
 :::
 
@@ -190,14 +202,15 @@ The columns available are:
 * **Access (4)** - the level of access given for that file
 * **Given Through (5)** - shows how the file was shared
 * **Sensitivity Label (6)** - shows if there is a sensitivity label assigned to the file
-* The **Remove Access (7)** action, which removes access for users and groups granted direct access to a file or folder
+* The **Remove Access (7)** action, which removes access to the selected items for people and groups with direct access, people added through links, and the links themselves
+  * Clicking this action opens the [confirmation dialog](#confirmation-dialog), where you need to confirm the removal of access
 
 Main links are marked in this section and are always listed first under their file or folder. [For more details, take a look at the Hero Links article.](../../reporting/hero-links.md)
 
 :::info
 
 **Please note!**  
-Since SharePoint does not allow deleting a hero/main link, you can only run the **Restrict Link Access** action on main links, which removes access for everyone except the people you shared the link with directly.
+Since SharePoint does not allow deleting a hero/main link, the **Remove Access** action changes main links to `Only people added` instead of deleting them. Only the people you shared the file or folder with directly keep access.
 
 :::
 

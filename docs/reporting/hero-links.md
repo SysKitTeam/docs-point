@@ -53,7 +53,7 @@ On the User Access report and in the Workspace Review Sharing step, the **Sharin
 
 On the **User Access report**, the **Details** column also shows when a user's access comes from a main link, for example, **Main Link (People in your org)**. This is also shown in exported reports and Workspace Review tasks.
 
-On the following reports, main links have their own icon, are named **Main Link (Anyone)** or **Main Link (People in your org)**, and are always listed first under their file or folder. These reports also include a **Main link setting** column, which shows the main link's setting for the file or folder, such as `Only people added`, `People in your org`, or `Anyone`. The **Main link setting** column is shown by default on these reports:
+On the following reports, main links have their own icon, are named **Main Link (Anyone)** or **Main Link (People in your org)**, and are always listed first under their file or folder. Other sharing links use a separate sharing link icon. Hovering over the icon shows **Main link** or **Other link**. These reports also include a **Main link setting** column, which shows the main link's setting for the file or folder, such as `Only people added`, `People in your org`, or `Anyone`. The **Main link setting** column is shown by default on these reports:
 
 * **Permissions Matrix report** - see the [Permissions Matrix report](access-reports.md#permissions-matrix-report)
 * **Externally Shared Content report** - see the [Externally Shared Content report](external-sharing-reports.md#externally-shared-content)
@@ -82,6 +82,8 @@ The following site metrics are also affected by the new sharing model:
   * You can also run the action from the **Manage** menu on the file or folder details screen, unless the main link setting is inherited from a parent folder.
 * The confirmation dialog shows who can access the item through the main link before and after the change.
 * In the **Actions Performed** list of the Workspace Review summary, **Restrict Link Access** is listed under its own name.
+* In **Workspace Review** sharing steps, there is no separate **Restrict Link Access** action. Each step has one remove action, such as **Remove Anyone Access**, that changes main links to `Only people added` and deletes other links.
+  * [For more details, take a look at the Workspace Review Sharing article.](../point-collaborators/workspace-review/sharing-step.md)
 
 :::
 

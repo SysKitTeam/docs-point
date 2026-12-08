@@ -11,6 +11,7 @@ To help you manage them, the following actions and reports are available in Sysk
 * **Agent actions**
   * [Block and Unblock](#block-and-unblock)
   * [Reassign](#reassign)
+  * [Add sponsor, Remove sponsor, and Change sponsors](#sponsor-actions)
   * [Delete](#delete-agent)
 * **Agent reports**
   * [Agent Knowledge Sources](reports/ai-agents-reports.md#agent-knowledge-sources-report)
@@ -27,7 +28,7 @@ To help you manage them, the following actions and reports are available in Sysk
 
 **Actions make changes** to your agents and apps in Microsoft 365, while **reports open a detailed view** of the selected agents or apps without changing anything.
 
-These actions and reports help you stop users from using agents, stop apps from signing in to your tenant, resolve ownerless agents by assigning a new owner, review what your agents and apps use and how they are used, and remove agents and apps that are no longer needed.
+These actions and reports help you stop users from using agents, stop apps from signing in to your tenant, resolve ownerless agents by assigning a new owner, manage agent sponsors, review what your agents and apps use and how they are used, and remove agents and apps that are no longer needed.
 
 * [Take a look at the AI Agents Reports article for more details on the agent reports.](reports/ai-agents-reports.md)
 * [Take a look at the Entra Apps Reports article for more details on the app reports.](reports/entra-apps-reports.md)
@@ -87,6 +88,28 @@ Note that the new owner must have access to the Power Platform environment where
 ![AI Agents - Reassign](../../static/img/ai-agents-apps-reassign.png)
 
 ![AI Agents - Reassign Confirmation Screen](../../static/img/ai-agents-apps-reassign-action.png)
+
+### Sponsor Actions
+
+The sponsor actions let you manage who is responsible for an agent. They can be completed for **Copilot Studio** agents that have an agent identity, because sponsors are set on the agent identity in Microsoft Entra ID. They are not available for **Agent Builder** and **SharePoint** agents.
+
+* **Add sponsor** adds one or more users or groups as sponsors of the selected agents.
+* **Remove sponsor** removes one or more sponsors from the selected agents.
+* **Change sponsors** replaces the complete list of sponsors of a single agent.
+  * Removing everyone leaves the agent without a sponsor.
+
+Once you generate the Agents Inventory report:
+
+* **Selecting one or more agents** lets you complete **the Add sponsor or Remove sponsor action**
+* **Selecting one agent** lets you complete **the Change sponsors action**
+* **Clicking the action** opens the dialog where you **select the sponsors** to add, remove, or keep
+* **Confirm the action** to apply the change
+
+The sponsor actions are also available on the agent details screen.
+
+The actions run with the Microsoft 365 permissions of the signed-in user. In the action logs, each sponsor is shown as a link you can click to drill down.
+
+Agent sponsors are updated during the agents sync, so the **Sponsors** shown on the agent details screen reflect the latest data from Microsoft Entra ID.
 
 
 

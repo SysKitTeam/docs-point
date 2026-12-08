@@ -27,13 +27,13 @@ description: This article lists improvements and bug fixes in the Syskit Point C
     * Now, planned reviews start on every planned date, regardless of late or manual reviews. If a review is still in progress on the next planned date, only that date is skipped.
 
 * **Improvements made to Agents.**
-  * **New Add Sponsor, Remove Sponsor, and Change Sponsors actions are available** on the **Agents Inventory** report for agents that have an agent identity.
+  * **New Add sponsor, Remove sponsor, and Change sponsors actions are available** on the **Agents Inventory** report and the agent details screen for Copilot Studio agents that have an agent identity.
     * You can add users or groups as sponsors.
-    * **Change Sponsors** is available when a single agent is selected.
+    * **Change sponsors** is available when a single agent is selected.
     * The actions run with the permissions of the signed-in user.
     * Sponsors in the action logs are shown as links you can click to drill down.
   * **Agent sponsors are now updated during the agents sync**, so the **Sponsors** shown on the agent details screen are up to date.
-  * For more details, [please take a look at the AI Agents Reports article.](../../ai-agents-and-apps/reports/ai-agents-reports.md#report-actions)
+  * For more details, [please take a look at the AI Agents Actions article.](../../ai-agents-and-apps/ai-agents-and-apps-actions.md#sponsor-actions)
 
 * **Entra app details now show who an enterprise app is available to.**
   * In the **General info** section, under **Enterprise app in your tenant**, the new **Available to** row shows **All users and apps** or **Assigned users and apps**, based on the app's **Assignment required** setting in Microsoft Entra ID.

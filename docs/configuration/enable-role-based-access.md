@@ -29,6 +29,7 @@ Clicking the tile showing the number of assigned users per role opens a **report
 Here, you can:
 * **See all users with the assigned role (1)**; by default, **Company Administrator and SharePoint Service Administrator Azure AD Roles are automatically assigned with the Syskit Point Admin role**
 * **Assign (2)** new users to the role; you can add **users**, **Microsoft 365 Administration roles**, **security groups,** and **Microsoft 365 Groups**
+  * Changes to the members of Microsoft 365 administration roles and security groups assigned to a Syskit Point role, including nested groups and Privileged Identity Management (PIM) activations, are picked up within about 5 minutes
 * **Export or schedule (3)** the report
 
 ![Manage Access - Syskit Point Admins](../../static/img/enable-role-based-access-admins.png)
