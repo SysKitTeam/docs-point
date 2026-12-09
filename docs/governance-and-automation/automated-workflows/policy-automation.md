@@ -25,6 +25,8 @@ In this article, you can find information on the following:
 * [Conditions](#conditions)
 * [Priority and Priority Overrides](#priority-and-priority-overrides)
 * [Managing Rules](#manage-rules)
+* [Quick-Start Recipes](#quick-start-recipes)
+* [Best Practices for Designing Rules](#best-practices-for-designing-rules)
 
 :::warning 
 Please Note!\
@@ -237,4 +239,121 @@ When the rule is **enabled again**, the **old tasks will remain as canceled**, b
 
 **Access Review is the only policy** where the task will **not be canceled if the rule is disabled, deleted, or updated**. 
 
+## Quick-Start Recipes
+
+Below, you can find some of the most common ways to use rules. **Use them as a starting point** and adapt the conditions and policies to fit your environment instead of building your rules from scratch.
+
+:::info
+Before creating a rule from a recipe, make sure the policies it uses are already set up. [Follow this article for more information.](../automated-workflows/set-up-policies.md)
 :::
+
+### Review External Access on Private Teams and Groups
+
+Ask owners of private Microsoft Teams and Microsoft 365 Groups that have guest users to regularly review who has external access.
+
+* **Conditions**
+  * **Privacy** - Is set to - `Private`
+  * **Workspace Type** - Is set to - `Microsoft Teams` and `Microsoft 365 Group`
+  * **Number of Guest Users** - Greater Than - `0`
+* **Policies**
+  * A **Workspace Review** policy created from the **External Sharing** template
+  * [For details on how to create Workspace Review policies, take a look at this article.](../workspace-review/setup-workspace-review.md)
+
+:::info
+Access Review will be retired in January 2027, so we recommend using Workspace Review policies in your rules. [For more details, take a look at the Migrate from Access Review to Workspace Review article.](../permissions-review/migrate-from-access-review-to-workspace-review.md)
+:::
+
+### Require Two Owners on New Microsoft 365 Groups
+
+Make sure all Microsoft 365 Groups created after a specific date, for example, the date you introduced your governance process, have at least two owners, and **let Syskit Point ask owners to resolve the issue** when they don't.
+
+* **Conditions**
+  * **Workspace Type** - Is set to - `Microsoft 365 Group`
+  * **Created** - After - select the date in the date picker
+* **Policies**
+  * A **Minimum Number of Owners** policy with the minimum number of owners set to 2 and **task delegation enabled**
+  * [For details on how to create Minimum Number of Owners policies, take a look at this article.](minimum-number-of-owners-admin.md)
+
+The [default rule](#default-rule) already applies the detection-only **Minimum 2 Owners (Default Policy)** to all workspaces. Since the default rule has the lowest priority, the policy from your new rule takes precedence on the matching groups, and Syskit Point creates tasks and sends emails as defined in the policy settings.
+
+### Apply a Custom Inactivity Policy to SharePoint Sites
+
+Detect inactive SharePoint sites with settings that differ from those you use for other workspaces, for example, a different inactivity period or type of archival.
+
+* **Conditions**
+  * **Workspace Type** - Is set to - `SharePoint Site`
+* **Policies**
+  * A custom **Inactive Workspaces** policy with your preferred settings
+  * [For details on how to create Inactive Workspaces policies, take a look at this article.](inactive-workspaces-admin.md)
+
+### Open Public Teams to Access Requests
+
+Let end users request access to your public Microsoft Teams.
+
+* **Conditions**
+  * **Privacy** - Is set to - `Public`
+  * **Workspace Type** - Is set to - `Microsoft Teams`
+* **Policies**
+  * An **Access Requests** policy
+  * [For details on how to create Access Requests policies, take a look at this article.](../access-requests/README.md)
+
+### Limit File Versions on Sites in a Hub
+
+Apply the same storage versioning limit to all sites associated with a specific hub site.
+
+* **Conditions**
+  * **Hub Site** - Equals - select the hub site from the available values
+* **Policies**
+  * The **Storage Versioning Limit** you want to apply
+  * [For details on how to create Storage Versioning Limits, take a look at this article.](../../storage-management/versioning-limits.md)
+
+:::warning
+**Please note!**\
+A service account must be connected to Syskit Point to apply Storage Versioning Limits via rules. Additionally, only sites directly associated with the selected hub site, and the hub site itself, match the **Hub Site** condition.
+:::
+
+## Best Practices for Designing Rules
+
+Keep the following in mind when planning your rules to **avoid common configuration mistakes**.
+
+### Set Priorities for Exceptions
+
+* **Give your most specific rules the highest priority**
+  * When two rules apply policies of the same type to a workspace, only the policy from the higher priority rule is applied
+  * This means a narrow rule set as 1 can apply stricter settings to a subset of workspaces, while a broader rule with a lower priority covers all other workspaces
+  * For example, a rule that applies a stricter Minimum Number of Owners policy to workspaces where **Department** is set to Finance should have a higher priority than a rule that applies a general Minimum Number of Owners policy to all Microsoft 365 Groups
+* **You don't need to plan around the default rule**, since it always has the lowest priority, and all rules you create take precedence over it
+* **A workspace can have only one active Workspace Review policy**; if multiple rules apply Workspace Review policies to the same workspace, the rule priority determines which policy is applied
+* **Click Preview before creating a rule** to check which workspaces the rule affects and whether there are any Priority Overrides
+
+### Choose Between Rules and Manually Applied Policies
+
+* **Use rules wherever possible**
+  * Rules cover both existing workspaces and new ones created in the future without any manual intervention
+* **Apply policies manually only for exceptions**, such as individual workspaces that need different settings than the ones your rules apply
+  * Manually applied policies always have the highest priority and replace a policy of the same type applied by a rule
+  * Keep track of these exceptions, since changes to your rules won't affect a workspace with a manually applied policy of the same type
+* **If you're moving from manually applied policies to rules**, remove the manually applied policies first so your rules can apply policies to all workspaces
+  * [For details, take a look at the Upgrade to Rules article.](upgrade-to-policy-automation.md)
+* To check where a policy is applied and **whether it was applied by a rule or manually**, use the [Policy Impact report](policy-impact-report.md)
+
+### Plan for the 10 Active Rules Limit
+
+* **Apply multiple policies with a single rule** when they target the same workspaces, instead of creating a separate rule for each policy
+* **Select multiple values within one condition** instead of creating a rule for each value
+  * For example, select several departments in the **Department** condition, or several workspace types in the **Workspace Type** condition
+* **Rely on the default rule** for a baseline overview of workspaces that are potentially not configured according to best practices; you don't need to create your own rule for that
+* **Be careful when disabling a rule to free up a spot**, since disabling, deleting, or updating a rule cancels tasks related to its policies, except for Access Review
+  * [For more details, take a look at the Manage Rules section.](#manage-rules)
+
+### Combine Rules with Provisioning Templates
+
+* **Policies defined in provisioning templates have precedence over rules**
+  * A workspace created from a template with governance policies keeps the template's policies, even if a rule applies a policy of the same type to it
+* **Use rules for policies that should apply across many templates**
+  * Instead of adding the same policies to each template, let a rule apply them based on conditions such as **Workspace Type** or **Department**
+  * This way, you'll need fewer provisioning templates, and you can change your policies in one place
+* **Define policies in a template only when workspaces created from it should always have specific policies**, regardless of your rules
+* **Use rules for policy types not available in templates**
+  * Templates currently support Access Review, Maximum Number of Owners, Minimum Number of Owners, and Orphaned Workspaces policies
+  * [For more details on templates, take a look at this article.](../provisioning/templates.md)
