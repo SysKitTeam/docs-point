@@ -33,20 +33,9 @@ On the task overview screen, you can find information on what is expected of you
 * Each section has **one remove action** that works for all link types, including main links, classic links, and people with direct access.
   * Since SharePoint does not allow deleting a hero/main link, the remove action changes main links to `Only people added`, so only the people you shared the file or folder with directly keep access. Other links are deleted.
   * [For more details, take a look at the Hero Links article.](../../reporting/hero-links.md)
+  * The progress notification and the **Actions** page show the name of the action you ran, for example, **Remove Anyone Access**.
 
 :::
-
-### Confirmation Dialog
-
-Clicking a remove action opens a confirmation dialog named after the action. Before you confirm, the dialog shows what will happen to the selected items, for example:
-
-* How many people and members of how many groups lose access to the files
-* How many links are deleted and stop working
-* How many main links change to `Only people added`
-
-Owners and people added directly keep their access.
-
-The progress notification and the **Actions** page show the name of the action you ran, for example, **Remove Anyone Access**.
 
 
 ## Remove Expired Links
@@ -67,10 +56,10 @@ The columns available are:
 * **Last Used (6)** - the date the content was last used
 * **Sensitivity label (7)** - shows if there is a sensitivity label assigned to the content
 * **Link Created On (8)** - shows when the link was created
-* **Recommendation** - provides a recommendation from Syskit Point on what actions should be taken. The column is shown next to the actions only when at least one item in the section has a recommendation, and items with a recommendation are listed first by default. The following recommendation could be suggested:
+* **Recommendation (9)** - provides a recommendation from Syskit Point on what actions should be taken. The column is shown next to the actions only when at least one item in the section has a recommendation, and items with a recommendation are listed first by default. The following recommendation could be suggested:
    * **Expired Links** - expired sharing links are no longer valid. You can safely remove them to reduce clutter and keep your workspace clean and secure 
 * The **Remove Expired Link (10)** action
-  * Clicking this action opens the [confirmation dialog](#confirmation-dialog), where you need to confirm the removal of the expired link
+  * Clicking this action opens the **Remove Expired Link** confirmation dialog, where you need to confirm the removal of the expired link
   * Since expired links already stopped working, no one loses access when you remove them
 
 The **Sharing link type** column, which shows whether a link is the main link of a file or folder or another type of link, is hidden by default but can be selected from the column chooser.
@@ -98,10 +87,12 @@ The columns available are:
   * If a link has no usage date, a tooltip in this column explains why the date is missing
 * **Sensitivity Label (7)** - shows if there is a sensitivity label assigned to the content
 * **Link Created On (8)** - shows when the link was created
-* **Recommendation** - provides a recommendation from Syskit Point on what actions should be taken. The column is shown next to the actions only when at least one item in the section has a recommendation, and items with a recommendation are listed first by default. The following recommendation could be suggested:
+* **Recommendation (9)** - provides a recommendation from Syskit Point on what actions should be taken. The column is shown next to the actions only when at least one item in the section has a recommendation, and items with a recommendation are listed first by default. The following recommendation could be suggested:
    * **Unused Link** - unused links are links that haven't been used in the last 30 days
-* The **Remove Unused Link (9)** action
-  * Clicking this action opens the [confirmation dialog](#confirmation-dialog), where you need to confirm the removal of access through the unused link
+* The **Remove Unused Link (10)** action
+  * Clicking this action opens the **Remove Unused Link** confirmation dialog, where you need to confirm the removal of access through the unused link
+  * Before you confirm, the dialog shows how many people and members of how many groups lose access, how many links are deleted, and how many main links change to `Only people added`
+  * Owners and people added directly keep their access
 
 :::info
 
@@ -111,6 +102,7 @@ Since SharePoint does not allow deleting a hero/main link, the **Remove Unused L
 :::
 
 ![Workspace Review - Sharing Step - Unused Links](../../../static/img/workspace-review-sharing-step-unused.png)
+
 
 Once you've completed the actions you want to take, clicking Next takes you to the next section of this step.
 
@@ -134,7 +126,9 @@ The columns available are:
    * **Expired Link** - expired sharing links are no longer valid, so you can remove them to reduce clutter and keep your workspace clean and secure
    * **Unused Link** - unused links are links that haven't been used in the last 30 days
 * The **Remove Anyone Access (9)** action
-  * Clicking this action opens the [confirmation dialog](#confirmation-dialog), where you need to confirm the removal of access for anyone using the link
+  * Clicking this action opens the **Remove Anyone Access** confirmation dialog, where you need to confirm the removal of access for anyone using the link
+  * Before you confirm, the dialog shows how many people and members of how many groups lose access, how many links are deleted, and how many main links change to `Only people added`
+  * Owners and people added directly keep their access
 
 :::info
 
@@ -167,7 +161,9 @@ The columns available are:
    * **Expired Link** - expired sharing links are no longer valid, so you can remove them to reduce clutter and keep your workspace clean and secure
    * **Unused Link** - unused links are links that haven't been used in the last 30 days
 * The **Remove Organization Access (8)** action
-  * Clicking this action opens the [confirmation dialog](#confirmation-dialog), where you need to confirm the removal of access for people in your organization using the link
+  * Clicking this action opens the **Remove Organization Access** confirmation dialog, where you need to confirm the removal of access for people in your organization using the link
+  * Before you confirm, the dialog shows how many people and members of how many groups lose access, how many links are deleted, and how many main links change to `Only people added`
+  * Owners and people added directly keep their access
 
 
 :::info
@@ -203,7 +199,8 @@ The columns available are:
 * **Given Through (5)** - shows how the file was shared
 * **Sensitivity Label (6)** - shows if there is a sensitivity label assigned to the file
 * The **Remove Access (7)** action, which removes access to the selected items for people and groups with direct access, people added through links, and the links themselves
-  * Clicking this action opens the [confirmation dialog](#confirmation-dialog), where you need to confirm the removal of access
+  * Clicking this action opens the **Remove Access** confirmation dialog, where you need to confirm the removal of access
+  * Before you confirm, the dialog shows how many people and members of how many groups lose access, how many links are deleted, and how many main links change to `Only people added`
 
 Main links are marked in this section and are always listed first under their file or folder. [For more details, take a look at the Hero Links article.](../../reporting/hero-links.md)
 

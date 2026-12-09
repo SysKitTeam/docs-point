@@ -29,6 +29,8 @@ To enable AI features:
 
 **Please note:** changes take **effect immediately**. Users may need to refresh Syskit Point to see new AI entry points, such as the Syskit Point Assistant icon.
 
+Syskit Point Admins see the **What's new** tooltip for the AI Assistant even when Point AI is turned off, so they can learn about the latest Point AI capabilities before enabling it.
+
 :::
 
 ![Enable AI-powered Features](../../static/img/enable-ai-features-checkbox.png)

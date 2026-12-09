@@ -81,8 +81,9 @@ The following site metrics are also affected by the new sharing model:
   * Selecting multiple files or folders lets you restrict their main links at once.
   * You can also run the action from the **Manage** menu on the file or folder details screen, unless the main link setting is inherited from a parent folder.
 * The confirmation dialog shows who can access the item through the main link before and after the change.
-* In the **Actions Performed** list of the Workspace Review summary, **Restrict Link Access** is listed under its own name.
+* **Restrict Link Access** is logged under its own name in action logs.
 * In **Workspace Review** sharing steps, there is no separate **Restrict Link Access** action. Each step has one remove action, such as **Remove Anyone Access**, that changes main links to `Only people added` and deletes other links.
+  * In the **Actions Performed** list of the Workspace Review summary, these actions are listed under the name of the action that was run, for example, **Remove Anyone Access**.
   * [For more details, take a look at the Workspace Review Sharing article.](../point-collaborators/workspace-review/sharing-step.md)
 
 :::
@@ -94,6 +95,8 @@ For tenants with the new sharing experience, the **Default Main Link Setting** s
 You can find this setting in the **General Info** section of the site details screen. On the [Sites Overview](../microsoft365-inventory/sites.md), the **Default Main Link Setting** column is hidden by default but can be selected from the column chooser.
 
 ### Main Links on File and Folder Details
+
+The file and folder details screens, like other SharePoint object screens, show the name of the object as the header.
 
 The **General Info** section on the file and folder details screens shows the **Main link setting** of the file or folder, such as `People in your org` or `Anyone`. This is the same value shown on reports, including a setting inherited from a parent folder.
 
