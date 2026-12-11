@@ -126,7 +126,7 @@ The agent details screen contains the following tiles:
   * The tile header shows the number of topics and how many of them are custom
   * Clicking **Explore** opens the full list of the agent's topics
 
-From the agent details screen, you can also complete the **Block** or **Unblock**, **Reassign**, and **Delete** actions for that agent.
+From the agent details screen, you can also complete the **Block** or **Unblock**, **Reassign**, **Add sponsor**, **Remove sponsor**, **Change sponsors**, and **Delete** actions for that agent.
 * [Take a look at the AI Agents Actions article for more details.](../ai-agents-and-apps-actions.md#agent-actions)
 
 ### Report Actions
@@ -135,7 +135,7 @@ The Agents Inventory report can be **exported as PDF, CSV and XLSX files**. Ther
 
 Selecting one or more agents in the report lets you:
 
-* **Complete agent actions**, such as Block, Unblock, Reassign, and Delete
+* **Complete agent actions**, such as Block, Unblock, Reassign, Add sponsor, Remove sponsor, Change sponsors, and Delete
   * [Take a look at the AI Agents Actions article for more details on all the available agent actions.](../ai-agents-and-apps-actions.md#agent-actions)
 * **Open the following reports** for the selected agents:
   * [Agent Knowledge Sources](#agent-knowledge-sources-report)
