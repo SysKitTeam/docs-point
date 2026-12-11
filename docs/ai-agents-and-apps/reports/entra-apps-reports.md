@@ -107,6 +107,7 @@ The app details screen contains the following tiles:
   * **App registration in publisher's tenant** - with information from the tenant where the app is registered, such as the Application ID, home tenant, object type, whether the publisher is verified, and the **Credentials** configured on the app
     * A warning icon is shown next to **Credentials** when the app has an expired, expiring, or long-lived client secret or certificate
   * **Enterprise app in your tenant** - with information from your tenant, such as the origin, object type, object ID, Application ID, whether the app is enabled, list of owners, and when it was created
+    * **Available to** - shown below the owner, it shows whether **All users and apps** or only **Assigned users and apps** can access the app. The value is based on the **Assignment required** setting of the enterprise app in Microsoft Entra ID and is updated during the **App Registration Sync**.
   * You can copy the IDs shown on the tile to the clipboard.
   * If information is controlled by the app publisher and can't be read from your tenant, the tile shows that it is not available.
 * **The Insights tile** shows the same highlights as the **Insights** column on the Apps Inventory report, with slightly more detail, showcasing any potential issues.

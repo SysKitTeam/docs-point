@@ -60,6 +60,8 @@ Selecting the Memberships template gives you the following options:
   * The first Workspace Review with these settings will start at the date and time you select here
 * **Choose the Recurrence pattern (4)** 
   * Select how often this review should repeat
+  * Planned reviews start on every planned date, even if a previous review started later than planned or a review was started manually
+    * If a review is still in progress on the next planned date, only that date is skipped
 * **Select the number of work days (5)** reviewers have to complete the task 
   * **Click the checkmarks (6)** if you want to:
     * **Receive completion emails** - selecting this sends an email every time a reviewer finishes the workspace review

@@ -53,10 +53,22 @@ To get a feel for how it works, try asking the following:
 
 * **Name the user, site, or group as precisely as you can.**
   * A display name, email address, or sign-in name all work.
+  * If you have selected a user on a report or screen, you don't need to enter their name. See [Ask About a Selected User](#ask-about-a-selected-user).
 * **Include a time range for activity questions.**
   * For example, *"in the last 30 days"* or *"between May 1 and May 25"*.
 * **Ask compound questions when you need the full picture.**
   * Point Assistant can combine lookups across users, access, activity, and reports in a single question.
+
+## Ask About a Selected User
+
+**Point Assistant recognizes a user you select on a report or screen**, so you can ask about that user without entering their name or email address.
+
+* **Select a user (1)** on a report or screen in Syskit Point.
+* **Open the Point AI Assistant (2)** and ask your question, for example, *"What does this user have access to?"*
+  * Point Assistant answers about the selected user.
+
+
+![Syskit Point AI Assistant - Selected User](../../../static/img/point-assistant-ai-selected-user.png)
 
 ## Block or Unblock User Sign-in
 
