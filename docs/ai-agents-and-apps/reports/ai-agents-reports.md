@@ -138,7 +138,7 @@ The agent details screen contains the following tiles:
   * The tile header shows the number of topics and how many of them are custom
   * Clicking **Explore** opens the full list of the agent's topics
 
-From the agent details screen, you can also complete the **Block** or **Unblock**, **Reassign**, **Add sponsor**, **Remove sponsor**, and **Delete** actions for that agent.
+From the agent details screen, you can also complete the **Block** or **Unblock**, **Reassign**, **Add sponsor**, **Remove sponsor**, **Change sponsors**, and **Delete** actions for that agent.
 * [Take a look at the AI Agents Actions article for more details.](../ai-agents-and-apps-actions.md#agent-actions)
 
 ### Report Actions
@@ -150,7 +150,7 @@ The Agents Inventory report can be **exported as PDF, CSV and XLSX files**. Ther
 * **The number of selected agents** is shown on the left side of the toolbar; click **X** to clear the selection
 * **Agent actions** are shown next to it, such as Block, Unblock, Delete, and Reassign owner
   * The number next to each action shows how many of the selected agents the action applies to, for example, **Block (17)**
-  * The **Add sponsor** and **Remove sponsor** actions are grouped under **Manage sponsors**
+  * The **Add sponsor** and **Remove sponsor** actions are grouped under **Manage sponsors**; when exactly one agent is selected, **Change sponsors** is also available there
   * [Take a look at the AI Agents Actions article for more details on all the available agent actions.](../ai-agents-and-apps-actions.md#agent-actions)
 * **Go to report** on the right side of the toolbar opens the following reports for the selected agents; the number next to each report shows how many of the selected agents it includes:
   * [Agent Knowledge Sources](#agent-knowledge-sources-report)

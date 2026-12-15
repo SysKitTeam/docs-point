@@ -11,7 +11,7 @@ To help you manage them, the following actions and reports are available in Sysk
 * **Agent actions**
   * [Block and Unblock](#block-and-unblock)
   * [Reassign](#reassign)
-  * [Add sponsor and Remove sponsor](#sponsor-actions)
+  * [Add, Remove, and Change sponsors](#sponsor-actions)
   * [Delete](#delete-agent)
 * **Agent reports**
   * [Agent Knowledge Sources](reports/ai-agents-reports.md#agent-knowledge-sources-report)
@@ -101,14 +101,18 @@ The sponsor actions let you manage who is responsible for an agent. They can be 
 
 * **Add sponsor** adds one or more users or groups as sponsors of the selected agents.
 * **Remove sponsor** removes one or more sponsors from the selected agents.
+* **Change sponsors** replaces the complete list of sponsors of a single agent.
+  * Removing everyone leaves the agent without a sponsor.
 
 Once you generate the Agents Inventory report:
 
 * **Selecting one or more agents** and **clicking Manage sponsors** in the actions toolbar lets you choose **the Add sponsor (1) or Remove sponsor (2) action**
   * The number next to each action shows how many of the selected agents it applies to
+* **Selecting exactly one agent** also shows **the Change sponsors action** under **Manage sponsors**
 * **Clicking the action** opens the dialog where you **select the sponsors (3)** in the **Sponsors** field
-  * The selected sponsors are added to or removed from each of the selected agents
-* **Click the Add sponsor or Remove sponsor button (4)** to apply the change
+  * **For Add sponsor and Remove sponsor**, the selected sponsors are added to or removed from each of the selected agents
+  * **For Change sponsors**, the selected sponsors replace the agent's current sponsors
+* **Click the Add sponsor or Remove sponsor button (4)**, or confirm the Change sponsors dialog, to apply the change
 
 ![AI Agents - Manage Sponsors](../../static/img/ai-agents-apps-manage-sponsors.png)
 
