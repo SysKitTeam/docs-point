@@ -48,20 +48,6 @@ Once you've selected the options that best suit your needs for this policy, **cl
 
 ![Blocked Users with Assigned Licenses - Severity](../../../static/img/orphaned-users-admin-edit-policy.png)
 
-### Check the SharePoint Site User Before Removal
-
-Syskit Point can check that an orphaned user still exists on a SharePoint site, and that the site user belongs to the same Microsoft Entra ID account, before automatically removing the user from that site. This prevents active accounts from being removed, for example, on sites where a cross-tenant migration left SharePoint user entries that no longer match the data in Syskit Point.
-
-To turn on this check, [please contact Syskit support](https://support.syskit.com/hc/en-us/requests/new?ticket_form_id=21891417027473).
-
-When the check is turned on and the Orphaned Users policy resolves vulnerabilities automatically:
-* **If the user no longer exists on the site**, Syskit Point skips the removal and updates its own data, so the user is no longer shown for that site.
-* **If the SharePoint site user belongs to a different Microsoft Entra ID account**, or has no Microsoft Entra ID account, Syskit Point skips the removal, and the user stays detected as an orphaned user.
-  * The removal action is shown as **Completed with errors** in the Action Details, with the following error: `The SharePoint site user with ID {ID} belongs to a different Entra ID account`
-  * Skipping the removal on one site doesn't prevent removing the user from other sites, or removing other orphaned users.
-
-The check applies only to automatic removal by the Orphaned Users policy. Removing orphaned users manually works as before.
-
 :::info
 * **Policy vulnerability is not detected for OneDrive workspaces where the Primary admin is blocked or deleted**, as this is expected during user offboarding and similar scenarios.
 * **Primary admins cannot be deleted from a workspace** automatically. This requires manual intervention and replacing the deleted or blocked Primary admin with an active user. 

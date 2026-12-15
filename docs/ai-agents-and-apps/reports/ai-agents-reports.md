@@ -59,7 +59,7 @@ The report grid shows the following columns:
 
 Use the **Inactive** view to find agents that are no longer being used and decide whether they are still needed. By default, an agent is considered inactive when it has had no activity in the last 90 days. The Inactive insight and view become available once Syskit Point has collected 90 days of agent activity.
 
-Use the **Sponsorless agents** view to find agents that don't have an active sponsor. Sponsors are the people responsible for the business side of an agent, such as why the agent exists and whether it should keep running.
+Use the **Sponsorless agents** view to find Copilot Studio agents with an agent identity that don't have an active sponsor. Sponsors are the people responsible for the business side of an agent, such as why the agent exists and whether it should keep running.
 
 * An agent is **sponsorless** when none of its sponsors is active, for example, when its only sponsor is a group without active members
 * The **Sponsorless** insight applies to **Copilot Studio** agents that have an agent identity, because sponsors are set on the agent identity in Microsoft Entra ID

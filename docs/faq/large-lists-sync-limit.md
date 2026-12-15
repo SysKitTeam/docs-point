@@ -4,7 +4,7 @@ description: This article explains why Syskit Point doesn't sync SharePoint list
 
 # Large Lists and Subsites Sync Limit
 
-**Syskit Point doesn't sync SharePoint lists or subsites with more than 1 million items.** The rest of the site is synced as usual, but the data Syskit Point shows for that site or team is incomplete. Such sites and teams are **partially synced**.
+**Syskit Point doesn't sync SharePoint lists or subsites with more than 1 million items.** Microsoft doesn't recommend lists or subsites of this size, and excluding them from sync keeps syncing fast and stable. The rest of the site is synced as usual, but the data Syskit Point shows for that site or team is incomplete. Such sites and teams are **partially synced**.
 
 The lists and subsites that aren't synced are still shown in Syskit Point, together with their type and number of items, so you always know what exists, why it isn't synced, and where data may be incomplete. You can't drill into them, though, because Syskit Point doesn't collect their data.
 

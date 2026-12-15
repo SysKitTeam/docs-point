@@ -116,7 +116,7 @@ Once you generate the Agents Inventory report:
 
 The sponsor actions are also available under **Manage sponsors** in the ellipsis (⋮) menu at the end of each row, and on the agent details screen.
 
-To find agents that don't have an active sponsor, use the **Sponsorless agents** view on the [Agents Inventory report](reports/ai-agents-reports.md#report-data).
+To find Copilot Studio agents with an agent identity that don't have an active sponsor, use the **Sponsorless agents** view on the [Agents Inventory report](reports/ai-agents-reports.md#report-data).
 
 The actions run with the Microsoft 365 permissions of the signed-in user. In the action logs, each sponsor is shown as a link you can click to drill down.
 
