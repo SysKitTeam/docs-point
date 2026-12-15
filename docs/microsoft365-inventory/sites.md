@@ -45,6 +45,8 @@ The default columns displayed in the overview are the following:
   * Storage Used
   * Sharing Settings
 
+Sites that are only partially synced are marked with a warning icon next to the site name. This happens when a site contains SharePoint lists or subsites with more than 1 million items, which Syskit Point doesn't sync, so the data for that site is incomplete. Hover over the icon for more details, or [take a look at the Large Lists and Subsites Sync Limit article](../faq/large-lists-sync-limit.md).
+
 Additional columns are available in the **column chooser**, located in the top right of the overview. The additional columns available are:
 
 

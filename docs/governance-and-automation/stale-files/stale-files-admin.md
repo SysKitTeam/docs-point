@@ -40,7 +40,7 @@ To open the Stale Files settings screen, navigate to **Settings** > **Governance
 Here, you can:
 
 * **Create a new Stale Files policy (2)**
-* **Recalculate now (3)** - files are automatically reevaluated daily, but clicking this manually triggers the assessment of your files against the current policy rules
+* **Recalculate (3)** - files are automatically reevaluated daily, but clicking this manually triggers the assessment of your files against the current policy rules
   * If this action is currently running, the button is gray and cannot be clicked
 * **View the last time stale files were recalculated (4)** - shows the last time your files were assessed based on your existing stale files policies
 * **View all existing policies by name (5)**, including the default policy
@@ -57,7 +57,15 @@ Here, you can:
 
 ![Stale Files Policy](../../../static/img/stale-files-settings-list.png)
 
-The default Stale Files policy classifies files as stale when their **Last modified date is older than 180 days**. To ensure files are being classified as stale accurately, and based on your organization's requirements, edit the default policy or create an additional one that, for example, combines **Last modified** with **Last activity**.
+The default Stale Files policy classifies files as stale when their **Last modified date is older than 1 year**. To ensure files are being classified as stale accurately, and based on your organization's requirements, edit the default policy or create an additional one that, for example, combines **Last modified** with **Last activity**.
+
+:::info
+**Please note!**  
+The default policy previously used 180 days.
+* **If you haven't edited the default policy**, it is updated to 1 year automatically.
+* **If you've edited and saved the default policy**, your settings are kept, even if you saved it without changing anything.
+* **Stale file counts and potential savings are updated** after the next daily recalculation, or when you click **Recalculate**.
+:::
 
 * **Last modified** is a native Microsoft property. It updates whenever anything about a file changes, including changes that don't touch the content itself, such as metadata updates.
 * **Last activity** is calculated by Syskit Point based on audit data. It tracks actual activity on the file: whether it was viewed, edited, or downloaded.
@@ -100,6 +108,8 @@ The following properties are available:
 | **File extension** | is one of | `is one of mp4, mov, avi` |
 | **Sensitivity label** | is one of, is not one of, is not set | `is not set` |
 | **Retention label** | is one of, is not one of, is not set | `is not one of General` |
+
+When you add a new condition, **Last modified on** is set to `is older than 1 year` and **Last activity** is set to `is older than 180 days` by default. You can change both values.
 
 For sensitivity and retention labels:
 

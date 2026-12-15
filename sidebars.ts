@@ -996,6 +996,7 @@ const sidebars: SidebarsConfig = {
         'faq/privacy-and-compliance',
         'faq/partner-program',
         'faq/site-storage-limits',
+        'faq/large-lists-sync-limit',
         'faq/orphaned-users',        
         'faq/inactive-users-detection',
         'faq/provisioning-content-structure',

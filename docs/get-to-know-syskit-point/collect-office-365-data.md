@@ -38,6 +38,11 @@ Here is an overview of screens and actions triggered by clicking the Sync button
 * **Site details screen** - Sync action triggers **data collection for the currently viewed site only**; all information about site content, permissions, sharing links, access requests, etc. is collected. If the site in question has a connected Microsoft 365 Group, the Group data will also be collected.
 * **Group details screen** - Sync action triggers **data collection for the currently viewed Microsoft 365 Group only**; Microsoft 365 Groups & Microsoft teams additional information is collected, along with their memberships and their channel information. If the group in question has a connected Site, the Site data will also be collected.
 
+:::info
+**Please note!**  
+Syskit Point doesn't sync SharePoint lists or subsites with more than 1 million items. Sites and teams that contain them are partially synced, and their data in Syskit Point is incomplete. [Learn more about the large lists and subsites sync limit.](../faq/large-lists-sync-limit.md)
+:::
+
 ## Sync Schedule
 
 While the first Sync collects data for all SharePoint Online Sites, Microsoft Teams, Microsoft 365 Groups, Microsoft 365 tenant users and their OneDrive \(optional\), **all following Sync recurrences take changes into account, meaning that only SharePoint Online Sites and Microsoft 365 Groups with discovered changes will be synced.**
