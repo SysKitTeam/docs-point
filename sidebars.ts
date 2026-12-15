@@ -26,6 +26,7 @@ const sidebars: SidebarsConfig = {
             id: 'releases/cloud/README',
           },
           items: [
+            'releases/cloud/point-2026-12-15-release-note',
             'releases/cloud/point-2026-12-08-release-note',
             'releases/cloud/point-2026-12-01-release-note',
             'releases/cloud/point-2026-11-24-release-note',
@@ -996,6 +997,7 @@ const sidebars: SidebarsConfig = {
         'faq/privacy-and-compliance',
         'faq/partner-program',
         'faq/site-storage-limits',
+        'faq/large-lists-sync-limit',
         'faq/orphaned-users',        
         'faq/inactive-users-detection',
         'faq/provisioning-content-structure',

@@ -50,6 +50,8 @@ The default columns displayed in the overview are the following:
   * Guests
   * Activity
 
+Teams and groups that are only partially synced are marked with a warning icon next to their name. This happens when the connected site contains SharePoint lists or subsites with more than 1 million items, which Syskit Point doesn't sync, so the data for that team or group is incomplete. Hover over the icon for more details, or [take a look at the Large Lists and Subsites Sync Limit article](../faq/large-lists-sync-limit.md).
+
 There are additional columns available in the **column chooser**, located in the top right part of the overview. The additional columns available are:
 
 * Files 

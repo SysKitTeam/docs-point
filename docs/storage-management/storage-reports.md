@@ -62,7 +62,7 @@ The following data will be displayed in the columns:
   * Clicking the name opens the Site Storage report for the selected workspaces.
 * **Size**; shows the size of the site.
 * **Last 180 Days**; shows the storage trend for a site during this period along with an arrow that signifies the growth or reduction. Hovering above it gives you a percentage of how much.
-  * By default, the Last 180 Days column is shown on the report, but the following views are also available: **Largest Growth in last 7 days, Largest Growth in last 30 days, Largest Growth in last 90 days**, and **Stale Files - Potential Savings**.
+  * By default, the Last 180 Days column is shown on the report, but the following views are also available: **Largest Growth in last 7 days, Largest Growth in last 30 days, Largest Growth in last 90 days**, **Stale Files - Potential Savings**, and **Partially Synced Sites**.
 * **State**; show the state of the site, whether it is active, archived, or other.
   * Keep in mind that sites archived via In-place Archive still count towards your active storage usage. Sites archived via Microsoft 365 Archive no longer consume your active storage quota; this archived data incurs costs only if your total storage (active and archived) exceeds your licensed quota.
 * **Storage Limit**; show the storage limit for the site.
@@ -82,6 +82,17 @@ Storage data for workspaces is collected from the **date of your initial Syskit 
 
 **If your Point was deployed before the Storage Management feature** integration, the data is collected from the date you **update your Syskit Point version** to the one that contains the Storage Management feature.
 :::
+
+### Partially Synced Sites
+
+Syskit Point doesn't sync SharePoint lists or subsites with more than 1 million items, so data for the sites that contain them is incomplete. When one or more sites are partially synced, the following is available on the Storage Metrics report:
+
+* **An info message above the grid** shows how many sites are partially synced
+  * **Clicking Show sites** applies the **Partially Synced Sites** view, which shows only the partially synced sites
+  * The **Partially Synced Sites** view is also available in the views dropdown, even after you dismiss the message
+  * **Clicking Learn about large lists** opens the [Large Lists and Subsites Sync Limit article](../faq/large-lists-sync-limit.md)
+* **Partially synced sites are marked with a warning icon** next to the site name; hover over the icon to see why the data is incomplete
+* **Selecting a partially synced site** shows the **Not synced** section in the side panel, which lists the lists and subsites that aren't synced, with their type and number of items
 
 ## Site Storage Metrics
 
