@@ -13,7 +13,7 @@ In this article, there is information on the following AI Agents reports:
 * [Agent Activity Report](#agent-activity-report)
 * [Agent Configuration Changes Report](#agent-configuration-changes-report)
 
-These reports can be accessed in the Report Center by selecting the **AI Agents** category in the filter. The Agent Knowledge Sources, Agent Tools, Agent Topics, Agent Activity, and Agent Configuration Changes reports can also be opened from the Agents Inventory report by selecting one or more agents.
+These reports can be accessed in the Report Center by selecting the **AI Agents** category in the filter. The Agent Knowledge Sources, Agent Tools, Agent Topics, Agent Activity, and Agent Configuration Changes reports can also be opened from the Agents Inventory report by selecting one or more agents and clicking **Go to report**.
 
 * [For reports on Entra apps, take a look at the Entra Apps Reports article.](entra-apps-reports.md)
 * [For the permissions granted to agents and apps, take a look at the Permissions and Consent Report article.](permissions-and-consent-report.md)
@@ -55,9 +55,17 @@ The report grid shows the following columns:
 * **Owner** - the user who owns the agent
 * **Status** - for example, Published, Draft, Approved, or Not approved
 * **Access** - whether the agent is Private, Shared, or available to Everyone
-* **Insights** - highlights such as Ownerless, Blocked, Sensitive, or Inactive
+* **Insights** - highlights such as Ownerless, Sponsorless, Blocked, Sensitive, or Inactive
 
 Use the **Inactive** view to find agents that are no longer being used and decide whether they are still needed. By default, an agent is considered inactive when it has had no activity in the last 90 days. The Inactive insight and view become available once Syskit Point has collected 90 days of agent activity.
+
+Use the **Sponsorless agents** view to find Copilot Studio agents with an agent identity that don't have an active sponsor. Sponsors are the people responsible for the business side of an agent, such as why the agent exists and whether it should keep running.
+
+* An agent is **sponsorless** when none of its sponsors is active, for example, when its only sponsor is a group without active members
+* The **Sponsorless** insight applies to **Copilot Studio** agents that have an agent identity, because sponsors are set on the agent identity in Microsoft Entra ID
+* The **Sponsorless** insight is shown in the **Insights** column and on the **Insights** tile of the agent details screen
+* The **Sponsors** column is shown in the Sponsorless agents view; in other views, it's hidden by default but can be selected from the column chooser
+* To assign new sponsors, use the [sponsor actions](../ai-agents-and-apps-actions.md#sponsor-actions)
 
 The additional columns available in the column chooser are:
 
@@ -72,6 +80,10 @@ The additional columns available in the column chooser are:
 * Retention Label
 * Entra Agent Blueprint
 * Entra Agent Id
+* Sponsors
+  * Shows the sponsors of the agent as links you can click to drill down; only direct sponsors are shown, not the members of sponsor groups
+  * The column is empty if the agent has no sponsors, and shows **N/A** for agents that can't have sponsors
+  * You can filter the column by individual sponsors
 * Created On
 * Created By
 * Modified On
@@ -133,20 +145,27 @@ From the agent details screen, you can also complete the **Block** or **Unblock*
 
 The Agents Inventory report can be **exported as PDF, CSV and XLSX files**. There is also the **option to schedule the report**.
 
-Selecting one or more agents in the report lets you:
+**Selecting one or more agents** in the report opens the actions toolbar above the grid:
 
-* **Complete agent actions**, such as Block, Unblock, Reassign, Add sponsor, Remove sponsor, Change sponsors, and Delete
+* **The number of selected agents** is shown on the left side of the toolbar; click **X** to clear the selection
+* **Agent actions** are shown next to it, such as Block, Unblock, Delete, and Reassign owner
+  * The number next to each action shows how many of the selected agents the action applies to, for example, **Block (17)**
+  * The **Add sponsor** and **Remove sponsor** actions are grouped under **Manage sponsors**; when exactly one agent is selected, **Change sponsors** is also available there
   * [Take a look at the AI Agents Actions article for more details on all the available agent actions.](../ai-agents-and-apps-actions.md#agent-actions)
-* **Open the following reports** for the selected agents:
+* **Go to report** on the right side of the toolbar opens the following reports for the selected agents; the number next to each report shows how many of the selected agents it includes:
   * [Agent Knowledge Sources](#agent-knowledge-sources-report)
   * [Agent Tools](#agent-tools-report)
   * [Agent Topics](#agent-topics-report)
   * [Agent Activity](#agent-activity-report)
   * [Agent Configuration Changes](#agent-configuration-changes-report)
 
+When no agents are selected, **Go to report** is still shown above the grid. Selecting a report there opens its selection screen, where you can include all agents or select individual ones.
+
+You can also **click the ellipsis (⋮) at the end of a row** to complete actions for that agent. The menu contains the agent actions, the **Manage sponsors** submenu, and the **Go to report** submenu.
+
 ## Agent Knowledge Sources Report
 
-The **Agent Knowledge Sources** report helps you discover all the **knowledge sources the selected agents use**.
+The **Agent Knowledge Sources** report helps you discover all the **knowledge sources the selected agents use**, including the knowledge sources of **Agent Builder** agents.
 
 ### Generate Report
 
@@ -158,7 +177,10 @@ You can open the Agent Knowledge Sources report in two ways:
   * **Click the Agent Knowledge Sources report tile** to open the selection screen with the list of agents from the Agents Inventory.
   * **Select the agents** you want to include in the report to generate it.
 * From the **Agents Inventory report**:
-  * **Select one or more agents** and **click the Knowledge Sources action**.
+  * **Select one or more agents** in the report.
+  * **Click Go to report** on the right side of the actions toolbar.
+  * **Select Knowledge Sources** to open the report for the selected agents. 
+    * The number next to it shows how many of the selected agents are included.
 
 ### Report Data
 
@@ -184,7 +206,10 @@ You can open the Agent Tools report in two ways:
   * **Click the Agent Tools report tile** to open the selection screen with the list of agents from the Agents Inventory.
   * **Select the agents** you want to include in the report to generate it.
 * From the **Agents Inventory report**:
-  * **Select one or more agents** and **click the Tools action**.
+  * **Select one or more agents** in the report.
+  * **Click Go to report** on the right side of the actions toolbar.
+  * **Select Tools** to open the report for the selected agents.
+    * The number next to it shows how many of the selected agents are included.
 
 ### Report Data
 
@@ -208,7 +233,10 @@ You can open the Agent Topics report in two ways:
   * **Click the Agent Topics report tile** to open the selection screen with the list of agents from the Agents Inventory.
   * **Select the agents** you want to include in the report to generate it.
 * From the **Agents Inventory report**:
-  * **Select one or more agents** and **click the Topics action**.
+  * **Select one or more agents** in the report.
+  * **Click Go to report** on the right side of the actions toolbar.
+  * **Select Topics** to open the report for the selected agents. 
+    * The number next to it shows how many of the selected agents are included.
 
 ### Report Data
 
@@ -237,7 +265,10 @@ You can open the Agent Activity report in two ways:
   * **Click the Agent Activity report tile** to open the selection screen with the list of agents from the Agents Inventory.
   * **Select the agents** you want to include in the report to generate it.
 * From the **Agents Inventory report**:
-  * **Select one or more agents** and **click the Agent Activity action**.
+  * **Select one or more agents** in the report.
+  * **Click Go to report** on the right side of the actions toolbar.
+  * **Select Agent Activity** to open the report for the selected agents. 
+    * The number next to it shows how many of the selected agents are included.
 
 ### Report Data
 
@@ -275,7 +306,10 @@ You can open the Agent Configuration Changes report in two ways:
   * **Click the Agent Configuration Changes report tile** to open the selection screen with the list of agents from the Agents Inventory.
   * **Select the agents** you want to include in the report to generate it.
 * From the **Agents Inventory report**:
-  * **Select one or more agents** and **click the Agent Configuration Changes action**.
+  * **Select one or more agents** in the report.
+  * **Click Go to report** on the right side of the actions toolbar.
+  * **Select Agent Configuration Changes** to open the report for the selected agents. 
+    * The number next to it shows how many of the selected agents are included.
 
 ### Report Data
 

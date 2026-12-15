@@ -1,5 +1,5 @@
 ---
-description: This article lists improvements and bug fixes in the Syskit Point Cloud version 2026.4.172.1
+description: This article lists improvements and bug fixes in the Syskit Point Cloud version 2026.4.172.19
 ---
 
 # December 15, 2026

@@ -170,7 +170,9 @@ Some of the actions are:
 *  **Remove user/group from SharePoint group**
 *  **Change admins**
 
-The User Access report can be **exported as PDF and XLSX files**. There is also the **option to schedule the report**.
+The User Access report can be **exported as PDF, CSV and XLSX files**. There is also the **option to schedule the report**.
+
+When you export or schedule a **report view** that shows custom metadata columns, the exported file includes those metadata columns and their values. If a metadata column has the same name as a built-in column, for example, **Department**, the metadata column is exported as **Department (Metadata)**.
 
 
 ## Unique Permissions Report
@@ -411,7 +413,9 @@ Users' access can be removed and managed directly from this report. Select the i
 
 The available action for this report is choosing to **Change Owners**.
 
-The Users with Privileged Access report can be **exported as PDF and XLSX files**. There is also the **option to schedule the report**.
+The Users with Privileged Access report can be **exported as PDF, CSV and XLSX files**. There is also the **option to schedule the report**.
+
+When you export or schedule a **report view** that shows custom metadata columns, the exported file includes those metadata columns and their values. If a metadata column has the same name as a built-in column, for example, **Department**, the metadata column is exported as **Department (Metadata)**.
 
 ## SharePoint Groups Report
 

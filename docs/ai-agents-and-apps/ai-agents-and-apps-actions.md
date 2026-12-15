@@ -11,7 +11,7 @@ To help you manage them, the following actions and reports are available in Sysk
 * **Agent actions**
   * [Block and Unblock](#block-and-unblock)
   * [Reassign](#reassign)
-  * [Add sponsor, Remove sponsor, and Change sponsors](#sponsor-actions)
+  * [Add, Remove, and Change sponsors](#sponsor-actions)
   * [Delete](#delete-agent)
 * **Agent reports**
   * [Agent Knowledge Sources](reports/ai-agents-reports.md#agent-knowledge-sources-report)
@@ -46,6 +46,13 @@ You can access the Agents Inventory report by:
 
 To open the agent details screen, **click the agent name** on the Agents Inventory report.
 
+On the Agents Inventory report, **selecting one or more agents** shows the available actions in the actions toolbar above the grid.
+
+* The number next to each action shows how many of the selected agents the action applies to
+* You can also **click the ellipsis (⋮) at the end of a row** to complete actions for that agent
+
+![AI Agents - Actions](../../static/img/ai-agents-apps-actions.png)
+
 ### Block and Unblock
 
 The Block and Unblock actions can be completed for **Copilot Studio** and **Agent Builder** agents.
@@ -78,9 +85,8 @@ The Reassign owner action can be completed for **Copilot Studio** and **Agent Bu
 
 Once you generate the Agents Inventory report:
 
-* **Selecting one agent** lets you complete **the Reassign owner action (1)**
-  * You can also select multiple agents to reassign them at once
-* **Clicking the Reassign owner action** opens the confirmation dialog where you can **select the new owner(s) (2)**
+* **Selecting one or more agents** lets you complete **the Reassign owner action**
+* **Clicking the Reassign owner action (1)** opens the confirmation dialog where you can **select the new owner(s) (2)**
 * **Click the Reassign owner button (3)** to set the new owner(s) of the agent once you've made your choice
 
 Note that the new owner must have access to the Power Platform environment where the agent is located.
@@ -100,18 +106,25 @@ The sponsor actions let you manage who is responsible for an agent. They can be 
 
 Once you generate the Agents Inventory report:
 
-* **Selecting one or more agents** lets you complete **the Add sponsor or Remove sponsor action**
-* **Selecting one agent** lets you complete **the Change sponsors action**
-* **Clicking the action** opens the dialog where you **select the sponsors** to add, remove, or keep
-* **Confirm the action** to apply the change
+* **Selecting one or more agents** and **clicking Manage sponsors** in the actions toolbar lets you choose **the Add sponsor (1) or Remove sponsor (2) action**
+  * The number next to each action shows how many of the selected agents it applies to
+* **Selecting exactly one agent** also shows **the Change sponsors action** under **Manage sponsors**
+* **Clicking the action** opens the dialog where you **select the sponsors (3)** in the **Sponsors** field
+  * **For Add sponsor and Remove sponsor**, the selected sponsors are added to or removed from each of the selected agents
+  * **For Change sponsors**, the selected sponsors replace the agent's current sponsors
+* **Click the Add sponsor or Remove sponsor button (4)**, or confirm the Change sponsors dialog, to apply the change
 
-The sponsor actions are also available on the agent details screen.
+![AI Agents - Manage Sponsors](../../static/img/ai-agents-apps-manage-sponsors.png)
+
+![AI Agents - Add Sponsor](../../static/img/ai-agents-apps-sponsors-add.png)
+
+The sponsor actions are also available under **Manage sponsors** in the ellipsis (⋮) menu at the end of each row, and on the agent details screen.
+
+To find Copilot Studio agents with an agent identity that don't have an active sponsor, use the **Sponsorless agents** view on the [Agents Inventory report](reports/ai-agents-reports.md#report-data).
 
 The actions run with the Microsoft 365 permissions of the signed-in user. In the action logs, each sponsor is shown as a link you can click to drill down.
 
 Agent sponsors are updated during the agents sync, so the **Sponsors** shown on the agent details screen reflect the latest data from Microsoft Entra ID.
-
-
 
 ### Delete Agent
 
@@ -121,7 +134,7 @@ The Delete action helps you remove agents that are no longer needed. It can be c
 
 Once you generate the Agents Inventory report:
 
-* **Selecting an agent** lets you complete **the Delete action (1)**
+* **Selecting one or more agents** lets you complete **the Delete action (1)**
 * **Clicking the Delete action** opens the confirmation dialog
 * **Type Delete (2)** in the designated area to confirm your choice
 * **Click the Delete agent (3)** button to delete the agent
@@ -132,9 +145,12 @@ Once you generate the Agents Inventory report:
 
 ## Agent Reports
 
-Agent reports can be opened from the **Agents Inventory** report by selecting one or more agents, or from the **Report Center** by selecting the **AI Agents** category. They show more details about the selected agents and don't make any changes to them.
+Agent reports can be opened from the **Agents Inventory** report by selecting one or more agents and clicking **Go to report**, or from the **Report Center** by selecting the **AI Agents** category. They show more details about the selected agents and don't make any changes to them.
 
+* The number next to each report shows how many of the selected agents it includes
 * [Take a look at the AI Agents Reports article for more details on the Agent Knowledge Sources, Agent Tools, Agent Topics, Agent Activity, and Agent Configuration Changes reports.](reports/ai-agents-reports.md)
+
+![AI Agents - Agent Reports](../../static/img/ai-agents-apps-agent-reports.png)
 
 ## Entra App Actions
 
