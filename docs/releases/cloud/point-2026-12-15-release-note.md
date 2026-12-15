@@ -18,6 +18,7 @@ description: This article lists improvements and bug fixes in the Syskit Point C
   * Syskit Point doesn't sync lists or subsites with more than 1 million items, so data for the sites and teams that contain them is incomplete.
   * Such sites and teams are marked with a warning icon on the **Storage Metrics** report and on the **Sites Overview** and **Teams & Groups Overview** screens.
   * Use the new **Partially Synced Sites** view on the **Storage Metrics** report to find them.
+  * For more details, [please take a look at the Large Lists and Subsites Sync Limit article.](../../faq/large-lists-sync-limit.md)
 
 * **Improvements made to Agents.**
   * **New Sponsorless insight is available** on the **Agents Inventory** report for Copilot Studio agents with an agent identity that don't have an active sponsor.
