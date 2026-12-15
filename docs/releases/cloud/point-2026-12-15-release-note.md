@@ -20,7 +20,7 @@ description: This article lists improvements and bug fixes in the Syskit Point C
   * Use the new **Partially Synced Sites** view on the **Storage Metrics** report to find them.
 
 * **Improvements made to Agents.**
-  * **New Sponsorless insight is available** on the **Agents Inventory** report for Copilot Studio agents that don't have an active sponsor.
+  * **New Sponsorless insight is available** on the **Agents Inventory** report for Copilot Studio agents with an agent identity that don't have an active sponsor.
     * Use the new **Sponsorless agents** view to find these agents.
     * A new **Sponsors** column has also been added. The column is hidden by default but can be selected from the column chooser.
   * **The actions toolbar on the Agents Inventory report has been redesigned**, and the sponsor actions are now grouped under **Manage sponsors**.
@@ -31,10 +31,6 @@ description: This article lists improvements and bug fixes in the Syskit Point C
 * **The default Stale Files policy now classifies files as stale if they haven't been modified for 1 year**, instead of 180 days.
   * If you've already changed the default Stale Files policy, your settings are kept.
   * For more details, [please take a look at the Stale Files article.](../../governance-and-automation/stale-files/stale-files-admin.md)
-
-* **Syskit Point can now check that an orphaned user still exists on a SharePoint site before removing them automatically.**
-  * This prevents active accounts from being removed, for example, after a cross-tenant migration.
-  * To turn on this check, [please contact Syskit support](https://support.syskit.com/hc/en-us/requests/new?ticket_form_id=21891417027473).
 
 * **The User Access report now loads faster.**
 
