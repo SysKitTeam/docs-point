@@ -6,7 +6,7 @@ description: >-
 
 # Navigate Through Syskit Point
 
-This article explains how to find your way around Syskit Point, from signing in to drilling down into the details of your workspaces.
+This article explains how to navigate through Syskit Point, from signing in to drilling down for more details about your workspaces.
 
 In this article, you can find information on the following:
 
@@ -42,9 +42,9 @@ After the sign-in, the Syskit Point Home screen opens.
 
 The home screen, also called the Dashboard, is where everything in Syskit Point starts.
 
-The Dashboard consists of tiles that show summary information about your Microsoft 365 environment. You can **reorder the tiles with a simple drag-and-drop action**, and the layout is saved per user.
+The Dashboard consists of tiles that show summary information about your Microsoft 365 environment. You can **reorder the tiles with a simple drag-and-drop action**.
 
-Syskit Point administrators can see the following tiles; click a tile name to learn more about it:
+Syskit Point Admins and Syskit Point Global Viewers can see the following tiles; click a tile name to learn more about it:
 
 * [**Inventory**](../microsoft365-inventory/explore-your-microsoft-365-dashboard.md#inventory) - shows the number of each type of workspace in your tenant; clicking View All opens the [Sites Overview](../microsoft365-inventory/sites.md) screen
 * [**Users**](../microsoft365-inventory/explore-your-microsoft-365-dashboard.md#users) - shows the number of users in your environment; clicking View All opens the [Users Overview](../microsoft365-inventory/users.md) screen
@@ -61,7 +61,7 @@ Syskit Point administrators can see the following tiles; click a tile name to le
 * [**Workspace Review**](../microsoft365-inventory/explore-your-microsoft-365-dashboard.md#workspace-review) - shows the progress of your Workspace Review tasks; find more details in the [Configure Workspace Review article](../governance-and-automation/workspace-review/setup-workspace-review.md)
 * [**Cleanup Opportunities**](../microsoft365-inventory/explore-your-microsoft-365-dashboard.md#cleanup-opportunities) - shows permission issues that build up over time, such as redundant unique permissions and leftover Anyone links; find more details in the [Cleanup Opportunities article](../governance-and-automation/cleanup-opportunities.md)
 
-Syskit Point collaborators can see the **Inventory**, **Users**, and **External Collaboration** tiles.
+Syskit Point collaborators can see the **Inventory**, **Users**, and **External Collaboration** tiles. Syskit Point Power Platform Admins can also see the **Power Platform** tile.
 
 [For a detailed overview of each tile, take a look at the Explore Your Microsoft 365 Dashboard article.](../microsoft365-inventory/explore-your-microsoft-365-dashboard.md)
 
@@ -84,6 +84,7 @@ The top right corner contains the following buttons:
 * [**Settings**](../configuration/how-to-configure-point.md) - set up & configure your Syskit Point preferences; this is available and visible only to Syskit Point Administrators
 * **Help** - quick access to Syskit Point documentation, contact us form, and what's new dialog
 * **Profile** - includes your profile details and contains buttons that lead to **Scheduled Reports** and [**Alerts**](../governance-and-automation/configure-alerts.md) as well as the **Sign Out** button
+* [**AI Assistant**](../ai-in-syskit-point/features/point-assistant.md) - opens Point Assistant, where you can ask questions about your Microsoft 365 environment; this button is available once Point AI is [enabled](../ai-in-syskit-point/enable-ai-features.md)
 
 ## Navigation
 
