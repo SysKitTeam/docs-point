@@ -25,6 +25,8 @@ In this article, you can find information on the following:
 * [Conditions](#conditions)
 * [Priority and Priority Overrides](#priority-and-priority-overrides)
 * [Managing Rules](#manage-rules)
+* [Rule Examples](#rule-examples)
+* [Best Practices for Setting Up Rules](#best-practices-for-setting-up-rules)
 
 :::warning 
 Please Note!\
@@ -33,7 +35,17 @@ To activate rules for auto-applying policies, please make sure you have already 
 
 ## Default Rule
 
-**When you acquire Syskit Point, a default rule is created that applies default policies to all workspaces in your environment - Minimum 2 Owners (Default Policy), Maximum 5 Owners (Default Policy), and Orphaned Workspaces (Default Policy)**; these policies serve to give you an overview of workspaces that are potentially not configured according to best practices; 
+**When you acquire Syskit Point, a default rule is created that applies default policies to all workspaces in your environment**, including the following:
+* Minimum 2 Owners (Default Policy)
+* Maximum 5 Owners (Default Policy)
+* Orphaned Workspaces (Default Policy)
+* Workspaces with Shadow Users (Default Policy)
+* Maximum 50 Members (Default Policy)
+* Private Workspaces Shared with Everyone (Default Policy)
+* Workspaces without a Sensitivity Label (Default Policy)
+* Inactive Workspaces
+
+These policies serve to give you an overview of workspaces that are potentially not configured according to best practices.
 * Default policies are configured as **detection-only policies**, meaning that **Syskit Point will not create tasks or send emails**.
 * If you have already applied Policies to your workspaces, **the default rule is configured to have the lowest priority, meaning that all additional rules that you create will have precedence**.
 * **The default rule is hidden from settings and cannot be modified or deleted**.
@@ -52,6 +64,7 @@ To create the rule, fill out the following information, as requested on the pop-
 * Under the General section, fill out the following:
   * **Rule Name (1)** - in this space, you can write your desired rule name
   * **Description (2)** - use it to describe the rule which you want to create
+  * Both **Rule Name** and **Description** are required fields
 * Under the **Priority section (3)**, set your desired level of priority for this rule by **selecting a number (4)** from the drop-down menu
   * Priority will be **set as 1 by default** and is the number that signifies the highest priority, with the number furthest from 1 signifying the lowest priority level
   * This change also affects priorities on previously defined rules
@@ -64,6 +77,7 @@ To create the rule, fill out the following information, as requested on the pop-
   * Once you've set the condition, **click the Save Condition (3)** button
   * Once saved, if you want to make changes **click the edit button** 
   * Once saved, if you want to delete it, **click the delete button**
+  * You need to define at least one condition
 * When you're ready, **click Next to continue (4)**
 
 :::info
@@ -77,11 +91,13 @@ Available conditions are explained in more detail in the [Conditions section](#c
   * Once you've selected the policy or policies, **click the Save Policy (4)** button
   * If you've set a policy but want to change it,  **click the edit button** 
   * If you've set a policy but want to delete it, **click the delete button**
+  * You need to define at least one policy
+  * To apply a **Storage Versioning Limit** with a rule, a service account must be connected to Syskit Point; this option is not available during the free trial
 * **Click the Preview button (5)** when your preferences have been set to see how this new rule would affect your workspaces
-   * By clicking preview, you can also see if there are **any “Priority Overrides”** on any of your workspace
+   * By clicking preview, you can also see the **Priority Overrides** - workspaces where higher priority policies are already in place, and the **Manual Overrides** - workspaces where manually applied policies are already in place
 * **Click the Create Rule button (6)** to finalize your selection
 
-The rule is enabled once you've created it and will start applying defined policies for the workspaces that meet the defined conditions. 
+The rule is enabled once you've created it and will start applying defined policies to all existing and new workspaces that meet the defined conditions. If a policy can't be applied to a certain workspace type, the rule doesn't apply it to workspaces of that type. 
 
 ![Rules - New Rule - Select Policy](../../../static/img/policy-automation-new-policy-third.png)
 
@@ -208,7 +224,7 @@ When it comes to setting the priority for your rules and how an override is appl
   * This means that the **highest priority rule should be set as 1** and the lowest priority rule should be set as the highest number available
 
 * If there are **two rules that apply policies of the same type**, the rule with the **highest priority level** applies the policy
-  * **Clicking Preview shows you the Priority Override** for the workspaces where the rule with the higher priority number will apply policies over the rule with a lower priority 
+  * **Clicking Preview shows you the Priority Overrides** - workspaces where a rule with a higher priority already applies a policy of the same type
 
 * If **two rules contain different policy types** that apply to the same workspace, **both rules apply the policies**
 
@@ -220,8 +236,10 @@ To manage your rules, complete the following:
 
 * **Navigate to Settings > Governance > Rules (1)**
 * Under the **All Rules (1)** section, you can see a list of all rules created for your environment as well as a number that shows the number of currently active rules out of the 10 active spots available
+* Under the **Applied To** column, you can see the number of workspaces each rule applies policies to; clicking the number opens a report showing those workspaces
 * To **disable a rule** in order to place another rule as active, **click the Disable button (2)** located under the Manage column
    * This can be done if you fill all 10 spots open for active rules and want to replace one or in case a rule should be temporarily deactivated
+   * A disabled rule is not deleted; it remains on the list, and you can enable it again by **clicking the Enable button**
 * To **edit a rule** and make changes, **click the Edit button (3)** located under the Manage column
 * To delete a rule and remove it from the list completely, **click the Delete button (4)** located under the Manage column
 
@@ -237,4 +255,70 @@ When the rule is **enabled again**, the **old tasks will remain as canceled**, b
 
 **Access Review is the only policy** where the task will **not be canceled if the rule is disabled, deleted, or updated**. 
 
+## Rule Examples
+
+Below, you can find examples of rules you can set up in Syskit Point. Use them as a starting point and adjust the conditions and policies to fit your needs.
+
+### Review External Access on Private Teams and Groups
+
+To have owners of private Microsoft Teams and Microsoft 365 Groups with guest users regularly review external access, set up the rule in the following way:
+* For conditions, set **Privacy** to **Private**, add a second condition using **Workspace Type** and select **Microsoft Teams** and **Microsoft 365 Group**, and add a third condition using **Number of Guest Users** with the **Greater Than** operator and the value **0**
+* Under policies, select a **Workspace Review** policy, for example, one created from the **External Sharing** template, which reviews external users, guests, and shared content only
+  * [For details on how to create Workspace Review policies, take a look at this article.](../workspace-review/setup-workspace-review.md)
+
+:::info
+Access Review will be retired in January 2027. To continue reviewing your workspaces without interruption, use Workspace Review policies in your rules. [For more details, take a look at the Migrate from Access Review to Workspace Review article.](../permissions-review/migrate-from-access-review-to-workspace-review.md)
 :::
+
+### Require Two Owners on Microsoft 365 Groups Created After a Specific Date
+
+To have Syskit Point ask owners to add a second owner to Microsoft 365 Groups created after a specific date, set up the rule in the following way:
+* For conditions, set **Workspace Type** to **Microsoft 365 Group**, and add a second condition using **Created** with the **After** operator and select the date in the date picker
+* Under policies, select a **Minimum Number of Owners** policy that requires 2 owners and has task delegation enabled
+  * [For details on how to set up Minimum Number of Owners policies, take a look at this article.](minimum-number-of-owners-admin.md)
+
+The [default rule](#default-rule) already applies the detection-only **Minimum 2 Owners (Default Policy)** to all workspaces. Since the default rule has the lowest priority, the policy applied by your rule takes precedence on the matching groups, and Syskit Point creates tasks and sends emails as defined in the policy settings.
+
+## Best Practices for Setting Up Rules
+
+Keep the following in mind when setting up your rules.
+
+### Set Rule Priorities
+
+* **Set the highest priority for your most specific rules**
+  * If two rules apply policies of the same type to a workspace, only the policy from the rule with the higher priority is applied
+  * This way, a rule that targets a smaller set of workspaces can apply different policy settings to them, while a broader rule with a lower priority covers all other workspaces
+* **The default rule always has the lowest priority**, meaning that all rules you create take precedence over it
+* **Click Preview before creating a rule** to check which workspaces the rule applies policies to, and whether there are any Priority Overrides or Manual Overrides
+
+### Choose Between Rules and Manually Applied Policies
+
+* **Use rules wherever possible**
+  * Rules cover existing workspaces as well as new ones that will be created in the future without any manual intervention
+* **Apply policies manually for exceptions**, such as workspaces that need different policy settings than the ones your rules apply
+  * Manually applied policies always have the highest priority and replace a policy of the same type applied by a rule
+  * Changes to your rules don't affect workspaces with a manually applied policy of the same type
+  * To find these workspaces, check the **Manual Overrides** when you preview a rule
+* **Removing policies on the Manage Policies screen removes only manually applied policies**; policies applied by rules are not affected
+* **If you're moving from manually applied policies to rules**, remove the manually applied policies first so your rules can apply policies to all workspaces
+  * [For details, take a look at the Upgrade to Rules article.](upgrade-to-policy-automation.md)
+* To check where a policy is applied and **whether it was applied by a rule or manually**, use the [Policy Impact report](policy-impact-report.md)
+
+### Plan for the 10 Active Rules Limit
+
+* **Apply multiple policies with a single rule** when they should be applied to the same workspaces, instead of creating a separate rule for each policy
+* **Select multiple values within one condition** instead of creating a separate rule for each value
+  * For example, select several departments in the **Department** condition or several workspace types in the **Workspace Type** condition
+* **Keep in mind that disabling, deleting, or updating a rule cancels tasks** related to its policies, except for Access Review
+  * [For more details, take a look at the Manage Rules section.](#manage-rules)
+* **Disabled rules remain on the list**, so you can enable them again when needed
+* If you need more than 10 active rules, [contact Syskit support](https://www.syskit.com/contact-us/)
+
+### Combine Rules with Provisioning Templates
+
+* **Policies selected in provisioning templates have precedence over rules**
+  * These policies are directly assigned to workspaces created using the template, so a rule will not apply a policy of the same type to them
+* **Use rules for policies that should be applied to workspaces created from multiple templates**
+  * Instead of adding the same policies to each template, apply them with a rule; this way, you'll need to create fewer provisioning templates
+* **Select policies in a template only when workspaces created using it should always have those policies**, regardless of your rules
+* [For more details on provisioning templates, take a look at this article.](../provisioning/templates.md)
