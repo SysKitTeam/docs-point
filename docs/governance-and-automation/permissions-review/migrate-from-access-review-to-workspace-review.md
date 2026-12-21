@@ -19,7 +19,7 @@ Here's a quick overview of what the migration from Access Review to Workspace Re
 * **Test Workspace Review**
   * As with Access Review, we recommend testing Workspace Review on a small number of workspaces first
 * **Configure Workspace Review e-mails**
-  * Customize the e-mails sent to reviewers, as described in the [Customize E-mails article](../../configuration/customize-emails.md#customize-workspace-review-e-mail)
+  * Customize the e-mails sent to reviewers, as described in the [Customize E-mails article](../../configuration/customize-emails.md#customize-e-mail-templates)
 * **Create Workspace Review policies and apply them to workspaces**
   * Replicate your current Access Review configuration, as described in the [Create Workspace Review Policies](#create-workspace-review-policies) and [Apply Workspace Review Policies](#apply-workspace-review-policies) sections
 * **Turn off Access Review**

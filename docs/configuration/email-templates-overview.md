@@ -4,9 +4,9 @@ description: This article explains which e-mail template is used for each policy
 
 # E-mail Templates Overview
 
-Syskit Point sends automated e-mails to workspace owners and admins as part of its governance policies. Each e-mail is built from a specific HTML template.
+Syskit Point sends automated e-mails to workspace owners and admins as part of its governance policies. Each e-mail is built from a specific e-mail template.
 
-Use this article to find which templates a policy uses, who receives each e-mail, and what the template file is called so you know which file to customize.
+Use this article to find which templates a policy uses, who receives each e-mail, and what the template is called so you know which template to customize.
 
 The following policies are included in the article:
 
@@ -19,9 +19,11 @@ The following policies are included in the article:
 
 
 :::info
-**Customized E-mails** are available in the Security & Compliance plan and higher tiers. See the [customize e-mails article](customize-emails.md) for instructions on modifying logos, banners, subjects, and custom templates.
+**Customized E-mails** are available in the Security & Compliance plan and higher tiers. See the [customize e-mails article](customize-emails.md) for instructions on customizing the header, footer, subject, and body of e-mail templates in the visual editor.
 
 :::
+
+{/* TODO (PM): Confirm whether the template names below match the names shown in the Customize e-mail templates list. */}
 
 
 ## Workspace Review
@@ -36,23 +38,23 @@ When active, the Workspace Review policy asks workspace owners to periodically c
 | Workspace Review – Completed | `AdminReviewCompletedTemplate` | All admins | Workspace Review ends (summary of results) |
 | Escalations | `ReviewEscalationReminderTemplate` | Workspace owners | Owner does not complete the review task on time |
 
-You can create a **custom e-mail subject, banner and message for owners** by configuring it in **Settings** > **E-mail** > **Customize Workspace Review E-mail**. For more details, [take a look at the Customize E-mails article](customize-emails.md).
+You can customize the **subject and body of each Workspace Review e-mail** in **Settings** > **E-mail** > **Customize e-mail templates**. For more details, [take a look at the Customize E-mails article](customize-emails.md#customize-e-mail-templates).
 
 Co-reviewers receive a separate e-mail (`CoReviewersReviewTaskCompletedTemplate.html`) after their Workspace Review task is completed.
 
 :::info
 **Please note!**  
 
-Some of the templates listed in the sections below are **shared across all policies that use them**:
+Each policy has its own set of e-mail templates. To find the templates used by a specific policy, **filter the list of templates by policy** in **Settings** > **E-mail** > **Customize e-mail templates**. For more details, [take a look at the Customize E-mails article](customize-emails.md#e-mail-templates-list).
+
+In [previous versions](customize-emails.md#previous-versions), some of the templates listed in the sections below are **shared across all policies that use them**:
 
 * `GroupByResolverAndPolicyTypeTemplate`
 * `GroupByPolicyTypeWithSeparateReassignemailTemplate`
 * `GroupByPolicyTypeRiskAcceptedTemplate`
 * `GroupByNewOwnerTemplate`
 
-These templates are used by the **Not Enough Owners**, **Too Many Owners**, **Orphaned Workspaces**, and **Inactive Workspaces** policies. If you edit any of them, the changes apply to **every policy** that uses the template. It is not possible to customize a template for a single policy.
-
-If you want per-policy wording, use the **subject, banner, and custom message** customization available for individual policies, for example **Workspace Review** and **Inactive Workspaces**. For more details, [take a look at the Customize E-mails article](customize-emails.md).
+These templates are used by the **Not Enough Owners**, **Too Many Owners**, **Orphaned Workspaces**, and **Inactive Workspaces** policies. If you edit any of them in previous versions, the changes apply to **every policy** that uses the template.
 :::
 
 
@@ -102,7 +104,7 @@ The Inactive Workspaces policy detects workspaces that have had no activity for 
 | Main Vulnerability Template | `GroupByResolverAndPolicyTypeTemplate` | Owners or admins (per policy settings) | Initial detection; vulnerability resolved |
 | Inactive Workspaces Reminder | `SiteOwnerInactiveContentTemplate` | Workspace owners | 3 business days before due date; 1 business day before due date |
 
-You can create a **custom e-mail subject, banner and message** by configuring it in **Settings** > **E-mail** > **Customize Inactive Workspaces E-mail** > **Customize e-mail** to change the subject, banner, and custom message. For more details, [take a look at the Customize E-mails article](customize-emails.md).
+You can customize the **subject and body of each Inactive Workspaces e-mail** in **Settings** > **E-mail** > **Customize e-mail templates**. For more details, [take a look at the Customize E-mails article](customize-emails.md#customize-e-mail-templates).
 
 
 ## Metadata, Privacy, and Sensitivity Review

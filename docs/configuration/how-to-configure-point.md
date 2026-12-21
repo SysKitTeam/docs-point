@@ -19,7 +19,7 @@ To help you stay up to date with the workings of your Microsoft 365 environment,
 **For detailed instructions on configuring your e-mail settings within Syskit Point, please follow the steps listed in the [Set Up E-mail article](../configuration/set-up-email.md).**
 :::
 
-Once the e-mail has been set up, you can also customize the e-mails that are **sent to workspace owners** as a part of **Workspace Review**, **Inactive Workspaces**, **Access Review tasks** (replaced by Workspace Review), and other policy tasks.
+Once the e-mail has been set up, you can also customize the e-mails that are **sent to workspace owners** as a part of **Workspace Review**, **Inactive Workspaces**, **Access Review tasks** (replaced by Workspace Review), and other policy tasks. You can edit each e-mail template in a visual editor, preview it, and send a test e-mail before putting it in use.
 
 E-mails are also used to receive [scheduled reports](../governance-and-automation/scheduled-reports.md) available in the **Reports** section of Syskit Point. 
 
