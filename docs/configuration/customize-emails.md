@@ -4,6 +4,8 @@ description: This article explains how to customize e-mails within Syskit Point.
 
 # Customize E-mails
 
+{/* TODO (PM): Confirm plan availability. The PM brief states there is no pricing influence. */}
+
 :::info
 **Customized E-mails** are available in the Security & Compliance plan and higher tiers. See the [pricing page](https://www.syskit.com/products/point/pricing/) for more details.
 :::
@@ -12,6 +14,162 @@ Syskit Point **provides the option to customize e-mails sent to site owners** as
 
 E-mails are also used to receive [scheduled reports](../governance-and-automation/scheduled-reports.md) available in the **Reports** section of Syskit Point. 
 
+You can customize e-mails in a **visual editor**, without editing HTML files. The following aspects of the e-mails can be customized:
+
+* **Header and footer images** shared by all e-mails
+* **Subject** of each e-mail template
+* **Body** of each e-mail template, including the wording, the order of the content, and links to your internal resources
+* **Style** of any element in the e-mail
+
+Each policy has its own set of e-mail templates, so you can use different wording for different policies.
+
+:::warning
+**Please note!**  
+Only Syskit Point Admin users can customize e-mails.
+:::
+
+:::info
+**Upgrading from a previous version?**  
+Your existing e-mail customizations are safe, and **nothing changes for recipients until you review and save the new templates**. See the [Upgrade from Previous Versions](#upgrade-from-previous-versions) section for details.
+:::
+
+{/* TODO (PM): Confirm exact UI labels for the tab, sections, statuses, and buttons. */}
+
+## Customize E-mail Templates
+
+To customize e-mails, navigate to **Settings** > **E-mail** > **Customize e-mail templates**. The tab is located next to the **E-mail delivery** and **Scheduled e-mails** tabs.
+
+Here you can:
+
+* Define the [shared layout](#shared-layout) used in all e-mails
+* [Find the template](#e-mail-templates-list) you want to customize
+* [Edit the template](#edit-an-e-mail-template) in the visual editor
+* [Preview the template and send a test e-mail](#preview-and-send-a-test-e-mail)
+* [Save and use the template](#save-and-use-a-template)
+* [Reset the template to default](#reset-a-template-to-default)
+
+![Customize E-mail Templates](../../static/img/customize-emails-templates-tab.png)
+
+### Shared Layout
+
+The **Shared layout** contains the **header** and **footer** images. You upload them once, and **they appear in every e-mail Syskit Point sends**.
+
+{/* TODO (PM): Confirm whether the Shared layout replaces the previous logo and banner settings, and confirm supported formats and recommended image sizes. */}
+
+To define the shared layout:
+
+* **Navigate to Settings > E-mail > Customize e-mail templates**
+* **Open the Shared layout section**
+* **Upload the header image**
+* **Upload the footer image**
+* **Click Save** to save your changes
+
+![Shared Layout](../../static/img/customize-emails-shared-layout.png)
+
+:::info
+**Hint!**  
+**Modifying the header and footer is a global action**, meaning that it **will affect all e-mails**.
+:::
+
+### E-mail Templates List
+
+The list shows **every e-mail template** Syskit Point sends. To find the template you want to customize, **filter the list by policy**.
+
+The status of each template shows whether it was changed:
+
+* **Customized** - the template was edited and saved
+* **Needs review** - the template was imported from a previous version and has to be reviewed before it is used; see the [Upgrade from Previous Versions](#upgrade-from-previous-versions) section for details
+
+Templates without a status use the default Syskit Point version.
+
+For more information on which e-mail each policy sends and who receives it, [take a look at the E-mail Templates Overview article](email-templates-overview.md).
+
+![E-mail Templates List](../../static/img/customize-emails-templates-list.png)
+
+### Edit an E-mail Template
+
+To edit an e-mail template, **click the template** in the list. The template opens in the visual editor, where you can:
+
+* **Edit the subject** of the e-mail
+* **Edit the body** of the e-mail, for example, to change the wording, reorder the content, or add links to your internal documentation or training videos
+* **Change the style of any element**, for example, fonts, colors, and alignment
+
+No HTML knowledge is needed.
+
+{/* TODO (PM): Document dynamic fields (e.g., workspace name, due date, action links) if they are available in the editor, and whether they can be removed. */}
+
+![Edit an E-mail Template](../../static/img/customize-emails-editor.png)
+
+### Preview and Send a Test E-mail
+
+Before you put a template in use, you can check what the recipients will see:
+
+* Click **Preview** to see what the e-mail looks like when sent
+* Click **Send test e-mail** and enter an e-mail address to receive the e-mail in your inbox
+
+Both options **include your unsaved changes**, so you can check the result before anyone receives the e-mail.
+
+### Save and Use a Template
+
+When you are satisfied with your changes, click **Save and use**. A confirmation dialog opens, reminding you that the new version is used for the next e-mail Syskit Point sends. Confirm to save your changes.
+
+The template is then marked as **Customized** in the list.
+
+![Save and Use](../../static/img/customize-emails-save-and-use.png)
+
+:::warning
+**Please note!**  
+**Saved templates take effect immediately.** The next e-mail Syskit Point sends uses the new version.
+:::
+
+### Reset a Template to Default
+
+To bring back the default Syskit Point version of a template, open the template and click **Reset to default**.
+
+{/* TODO (PM): Confirm whether Reset to default is available per template only, or also for all templates and the Shared layout. */}
+
+## Upgrade from Previous Versions
+
+**Your existing e-mail customizations are safe.** Recipients keep getting the same e-mails until you decide otherwise. What happens during the upgrade depends on how you customized e-mails before.
+
+### Customers Without Customized HTML Templates
+
+If you only customized the **logo**, **banner**, **subject**, or **custom message**, or did not customize e-mails at all, **the upgrade is automatic**:
+
+* Your logo, banner, subjects, and custom messages are moved to the new templates
+* No approval is needed
+* Recipients get the same e-mails as before
+
+The only change is the new interface, which you can use to customize the e-mails further.
+
+### Customers With Customized HTML Templates
+
+If you uploaded customized HTML templates, as described in the [E-mail Templates](#e-mail-templates) section:
+
+* **Your templates are imported automatically** the first time a Syskit Point Admin opens the **Customize e-mail templates** tab
+* Imported templates are marked as **Needs review** in the list
+* **Recipients keep getting the old e-mail** until you review the template and click **Save and use**
+
+There is no deadline to switch to the new templates.
+
+![Needs Review](../../static/img/customize-emails-needs-review.png)
+
+:::warning
+**Please note!**  
+Some formatting may not carry over exactly from your customized HTML templates. **Review each imported template** using [Preview](#preview-and-send-a-test-e-mail) and **Send test e-mail** before you click **Save and use**.
+:::
+
+## Previous Versions
+
+{/* TODO (PM): Add the Syskit Point Enterprise version that introduces the Customize e-mail templates tab. */}
+
+The steps below apply if the **Customize e-mail templates** tab is not yet available in your Syskit Point environment.
+
+In previous versions, e-mail customization can be performed in two locations within Syskit Point Settings:
+
+* **General Settings &gt; E-mail section** 
+* **Governance Settings &gt; Access Review Options** 
+
 The following aspects of the e-mails can be customized:
 
 * **Logo**
@@ -19,17 +177,7 @@ The following aspects of the e-mails can be customized:
 * **Subject**
 * **Additional message in the body of the e-mail**
 
-These changes can be performed in two locations within Syskit Point Settings:
-
-* **General Settings &gt; E-mail section** 
-* **Governance Settings &gt; Access Review Options** 
-
-:::warning
-**Please note!**  
-Only Syskit Point Admin users can customize e-mails.
-:::
-
-## E-mail Settings
+### E-mail Settings
 
 In E-mail settings, you can define:
  * **A global logo** that is used in all e-mails sent by Syskit Point
@@ -61,7 +209,7 @@ To define a banner used in e-mails:
 **Modifying the logo and banner** as described here **is a global action**, meaning that it **will affect all e-mails**.
 :::
 
-## Customize Workspace Review E-Mail
+### Customize Workspace Review E-Mail
 
 :::info
 **Hint!**  
@@ -94,7 +242,7 @@ The custom message can contain **plain text** or **HTML**. A **link has to be de
 You can immediately see the e-mail changes by clicking the **Preview e-mail button**, and a preview dialog opens, showing what your e-mail would look like when sent.
 
 
-## Customize Inactive Workspaces E-Mail
+### Customize Inactive Workspaces E-Mail
 
 :::info
 **Hint!**  
@@ -127,7 +275,7 @@ The custom message can contain **plain text** or **HTML**. A **link has to be de
 You can immediately see the e-mail changes by clicking the **Preview e-mail button**, and a preview dialog opens, showing what your e-mail would look like when sent.
 
 
-## E-mail Templates
+### E-mail Templates
 
 The **E-mail Templates** section in E-mail Settings lets you download the Syskit Point built-in templates, edit them to match your organization's requirements, and upload your customized versions. You can also reset all e-mail templates to their default setting.
 

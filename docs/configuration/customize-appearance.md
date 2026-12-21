@@ -42,7 +42,7 @@ Once your logo is selected, you can:
 ![Syskit Point - Appearance - New Logo](../../static/img/customize-appearance-new-logo.png)
 
 :::info
-Please note, this change to the logo is also applied to e-mails sent out. If you want to use a different logo for your e-mails, take a look at the [Customize E-mails article](customize-emails.md) for details on how to do so.
+Please note, this change to the logo is also applied to e-mails sent out. If you want to use a different header image for your e-mails, take a look at the [Customize E-mails article](customize-emails.md#shared-layout) for details on how to do so.
 :::
 
 ## Banner
@@ -63,7 +63,7 @@ Once your banner is selected, you can:
 ![Syskit Point - Appearance - New Banner](../../static/img/customize-appearance-new-banner.png)
 
 :::info
-Please note, this action only changes the banner on the Sign in page of Syskit Point. To add a custom banner for e-mails, please take a look at the [Customize E-mails article](customize-emails.md).
+Please note, this action only changes the banner on the Sign in page of Syskit Point. To add custom header and footer images for e-mails, please take a look at the [Customize E-mails article](customize-emails.md#shared-layout).
 :::
 
 ## Colors
